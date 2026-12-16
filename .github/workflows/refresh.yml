@@ -41,7 +41,13 @@ permissions:
 
 jobs:
   refresh:
-    runs-on: ubuntu-latest
+    # ubuntu-latest moved to 26.04, which the repo's Playwright version doesn't support
+    # (`npx playwright install --with-deps chromium` fails with "Playwright does not support
+    # chromium on ubuntu26.04-x64"), which silently broke every scheduled run from 2026-11-16;
+    # pin until Playwright is upgraded.
+    runs-on: ubuntu-24.04
+    # Full runs take ~35-65 min; cap prevents a hung run burning the 6h default.
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
