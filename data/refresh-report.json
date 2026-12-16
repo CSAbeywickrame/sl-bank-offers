@@ -1,123 +1,18 @@
 {
-  "runAt": "2026-11-09T09:15:11.780Z",
+  "runAt": "2026-12-16T12:50:35.561Z",
   "tokensUsed": {
-    "input": 1687476,
-    "output": 228898
+    "input": 0,
+    "output": 0
   },
   "banks": {
-    "commercial-bank": {
-      "status": "fetch-failed",
-      "sources": [
-        "https://www.combank.lk/rewards-promotions"
-      ],
-      "message": "HTTP 403",
-      "extracted": 0,
-      "reused": 0
-    },
-    "ndb": {
-      "status": "updated",
-      "sources": [
-        "https://www.ndbbank.com/cards/card-offers"
-      ],
-      "offersWritten": 48
-    },
-    "boc": {
-      "status": "fetch-failed",
-      "sources": [
-        "https://www.boc.lk/personal-banking/card-offers"
-      ],
-      "message": "HTTP 403",
-      "extracted": 0,
-      "reused": 0
-    },
-    "peoples-bank": {
-      "status": "updated",
-      "sources": [
-        "https://www.peoplesbank.lk/special-offers/"
-      ],
-      "offersWritten": 157,
-      "extracted": 113,
-      "reused": 107
-    },
-    "ntb": {
-      "status": "fetch-failed",
-      "sources": [
-        "https://www.nationstrust.com/promotions"
-      ],
-      "message": "HTTP 403",
-      "extracted": 0,
-      "reused": 0
-    },
-    "pan-asia-bank": {
-      "status": "updated",
-      "sources": [
-        "https://www.pabcbank.com/card-offers/"
-      ],
-      "offersWritten": 41
-    },
-    "union-bank": {
-      "status": "updated",
-      "sources": [
-        "https://www.unionb.com/credit-cards-offers/",
-        "https://www.unionb.com/credit-cards-offers/page/2/"
-      ],
-      "offersWritten": 40
-    },
-    "cargills-bank": {
-      "status": "updated",
-      "sources": [
-        "https://www.cargillsbank.com/products/cargills-bank-cards-promotions/",
-        "https://www.cargillsbank.com/products/mastercard-promotions/"
-      ],
-      "offersWritten": 57
-    },
-    "sampath": {
-      "status": "updated",
-      "sources": [
-        "https://www.sampath.lk/api/card-promotions"
-      ],
-      "offersWritten": 140,
-      "feedImagesResolved": 140,
-      "feedImagesFailed": 0
-    },
-    "dfcc": {
-      "status": "updated",
-      "sources": [
-        "https://www.dfcc.lk/cards/card-offers",
-        "https://www.dfcc.lk/cards/credit-card-offers",
-        "https://www.dfcc.lk/cards/cards/mastercard-offers",
-        "https://www.dfcc.lk/cards/cards/visa-offers"
-      ],
-      "offersWritten": 124
-    },
-    "seylan": {
-      "status": "updated",
-      "sources": [
-        "https://www.seylan.lk/promotions/cards?type[]=credit_card"
-      ],
-      "offersWritten": 976,
-      "extracted": 277,
-      "reused": 263
-    },
-    "nsb": {
-      "status": "updated",
-      "sources": [
-        "https://www.nsb.lk/category/card-offers/",
-        "https://www.nsb.lk/category/card-offers/page/2/",
-        "https://www.nsb.lk/category/card-offers/page/3/"
-      ],
-      "offersWritten": 18,
-      "extracted": 32,
-      "reused": 18
-    },
     "hnb": {
       "status": "updated",
       "sources": [
         "https://venus.hnb.lk/api/get_all_web_card_promos?page=1&limit=2000"
       ],
-      "offersWritten": 920,
-      "feedImagesResolved": 793,
-      "feedImagesFailed": 0
+      "offersWritten": 1174,
+      "feedImagesResolved": 920,
+      "feedImagesFailed": 5
     }
   }
 }
