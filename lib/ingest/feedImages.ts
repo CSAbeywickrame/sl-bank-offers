@@ -31,7 +31,8 @@ export interface FeedImageResult {
 
 // Where the catalog keeps local thumbnails; only urls under it count as a working prior image.
 const LOCAL_IMAGE_PREFIX = "/offer-images/";
-const CONCURRENCY = 6;
+// Each in-flight item may do a sharp decode/resize/encode, so this cap bounds CPU as well as network.
+const CONCURRENCY = 3;
 
 // Runs `task` over `items` with at most CONCURRENCY in flight.
 async function forEachLimited<T>(items: T[], task: (item: T) => Promise<void>): Promise<void> {

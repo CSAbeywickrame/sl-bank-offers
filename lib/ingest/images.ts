@@ -25,6 +25,15 @@ const THUMBNAIL_WIDTH = 640;
 const PORTRAIT_ASPECT_RATIO = 0.8;
 // Sub-folder of the public dir thumbnails are written to / served from.
 const OFFER_IMAGES_DIR = "offer-images";
+// libvips defaults to one worker thread per CPU core per operation; with several images processed
+// concurrently that pinned every core during refresh. Capping to 1 thread per op keeps total CPU
+// bounded by the caller's concurrency.
+const SHARP_THREADS_PER_OP = 1;
+// webp encode effort (sharp default is 4); 2 is notably cheaper to encode with negligible size
+// difference at 640px thumbnails.
+const THUMBNAIL_WEBP_EFFORT = 2;
+
+sharp.concurrency(SHARP_THREADS_PER_OP);
 
 // Returns the sha1 hex digest of a Buffer. Deliberately reimplemented rather than imported from
 // fetchAndStrip.ts (which imports prepareForVision below) — pulling hashContent from there back
@@ -93,7 +102,7 @@ export async function saveThumbnail(bytes: Buffer, publicDir: string): Promise<S
     const thumbnail = await sharp(bytes, { failOn: "none" })
       .rotate()
       .resize({ width: THUMBNAIL_WIDTH, withoutEnlargement: true })
-      .webp({ quality: 65 })
+      .webp({ quality: 65, effort: THUMBNAIL_WEBP_EFFORT })
       .toBuffer();
     mkdirSync(dir, { recursive: true });
     writeFileSync(filePath, thumbnail);
