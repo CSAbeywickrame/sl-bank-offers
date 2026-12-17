@@ -1,18 +1,8 @@
 {
-  "runAt": "2026-12-16T12:50:35.561Z",
+  "runAt": "2026-12-17T04:47:18.182Z",
   "tokensUsed": {
     "input": 0,
     "output": 0
   },
-  "banks": {
-    "hnb": {
-      "status": "updated",
-      "sources": [
-        "https://venus.hnb.lk/api/get_all_web_card_promos?page=1&limit=2000"
-      ],
-      "offersWritten": 1174,
-      "feedImagesResolved": 920,
-      "feedImagesFailed": 5
-    }
-  }
+  "banks": {}
 }

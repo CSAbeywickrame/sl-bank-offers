@@ -7530,27 +7530,6 @@
       "firstSeenAt": "2026-10-05T08:28:36.287Z"
     },
     {
-      "id": "union-bank-22465df1bd45",
-      "cardId": "union-bank-credit-cards",
-      "title": "SPAR 25% off on total bill",
-      "category": "supermarket",
-      "description": "25% off on total bill at SPAR",
-      "merchant": "SPAR",
-      "validFrom": "2026-11-14",
-      "validUntil": "2026-12-16",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "validDays": [
-        "wed",
-        "fri"
-      ],
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
       "id": "union-bank-a6538c304225",
       "cardId": "union-bank-credit-cards",
       "title": "Taj Samudra Colombo - Navratna 30% off",
@@ -16295,50 +16274,6 @@
       "firstSeenAt": "2026-09-28T08:18:52.368Z"
     },
     {
-      "id": "seylan-86340f030981",
-      "cardId": "seylan-credit-cards",
-      "title": "20% off at NILS for Seylan Credit Cards",
-      "category": "fashion",
-      "description": "20% discount on NILS purchases with Seylan credit cards. Applicable for bill values more than LKR 30,000. Maximum discount capped at LKR 30,000 per card per day. Not applicable on undergarments, party wear, accessories, denims, and already discounted items.",
-      "merchant": "NILS",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-16",
-      "termsLink": "https://www.seylan.lk/promotion/cards/online%20deals/nils/",
-      "sourceUrl": "https://www.seylan.lk/promotion/cards/online%20deals/nils/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "discountPct": 20,
-      "minSpend": 30000,
-      "maxDiscountAmount": 30000,
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "seylan-0aad9fda2055",
-      "cardId": "seylan-credit-cards",
-      "title": "10% off at NILS for Seylan Debit Cards",
-      "category": "fashion",
-      "description": "10% discount on NILS purchases with Seylan debit cards. Applicable for bill values more than LKR 30,000. Maximum discount capped at LKR 30,000 per card per day. Not applicable on undergarments, party wear, accessories, denims, and already discounted items.",
-      "merchant": "NILS",
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-16",
-      "termsLink": "https://www.seylan.lk/promotion/cards/online%20deals/nils/",
-      "sourceUrl": "https://www.seylan.lk/promotion/cards/online%20deals/nils/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "discountPct": 10,
-      "minSpend": 30000,
-      "maxDiscountAmount": 30000,
-      "cardTypes": [
-        "debit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
       "id": "seylan-7d82d7fe522b",
       "cardId": "seylan-credit-cards",
       "title": "House of Fashions",
@@ -22239,27 +22174,6 @@
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
     {
-      "id": "seylan-fdd446f52270",
-      "cardId": "seylan-credit-cards",
-      "title": "Choice Park Group 1 - Up to 20% Off",
-      "category": "fashion",
-      "description": "20% off for Seylan credit cards (for bill value more than Rs. 10,000) and 10% off for debit cards (for bill value more than Rs. 10,000).",
-      "merchant": "Choice Park Group 1",
-      "validUntil": "2026-12-16",
-      "termsLink": "https://www.seylan.lk/choice-park-group-1/",
-      "sourceUrl": "https://www.seylan.lk/choice-park-group-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "discountPct": 20,
-      "minSpend": 10000,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-09-21T07:41:38.845Z"
-    },
-    {
       "id": "seylan-8751feb1e767",
       "cardId": "seylan-credit-cards",
       "title": "Avirate - 20% Off Seylan Credit Cards",
@@ -22490,31 +22404,6 @@
         "classic"
       ],
       "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
-      "id": "seylan-7e2f01beac29",
-      "cardId": "seylan-credit-cards",
-      "title": "Giggles 15% Off with Seylan Credit & 10% Off with Debit Cards",
-      "category": "leisure",
-      "description": "15% discount with Seylan Credit Cards and 10% discount with Seylan Debit Cards at Giggles kids store.",
-      "merchant": "Giggles",
-      "validFrom": "2026-12-13",
-      "validUntil": "2026-12-16",
-      "termsLink": "https://www.seylan.lk/giggles-1_/",
-      "sourceUrl": "https://www.seylan.lk/giggles-1_/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 15,
-      "minSpend": 10000,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "cardTiers": [
-        "classic"
-      ],
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
     {
       "id": "seylan-8d0b44cfa088",
@@ -25493,34 +25382,6 @@
       "cardTypes": [
         "credit"
       ],
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "seylan-4f68aca6af0e",
-      "cardId": "seylan-credit-cards",
-      "title": "Be Desi - 25% for Credit Cards & 10% for Debit Cards",
-      "category": "fashion",
-      "description": "25% discount for Seylan Credit Cards and 10% discount for Debit Cards on clothing purchases at Be Desi.",
-      "merchant": "Be Desi",
-      "validFrom": "2026-10-18",
-      "validUntil": "2026-12-16",
-      "termsLink": "https://www.seylan.lk/be-desi-1/",
-      "sourceUrl": "https://www.seylan.lk/be-desi-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "discountPct": 25,
-      "minSpend": 5000,
-      "validDays": [
-        "wed",
-        "thu",
-        "sat",
-        "sun"
-      ],
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "offerType": "discount",
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
     {
@@ -34482,28 +34343,6 @@
       "firstSeenAt": "2026-09-21T07:41:38.845Z"
     },
     {
-      "id": "hnb-4155",
-      "cardId": "hnb-credit-cards",
-      "title": "Up to 45% off on Selected items + Up to 12 months 0% installments at Raja Jewellers",
-      "category": "other",
-      "description": "Up to 45% off on Selected items + Up to 12 months 0% installments at Raja Jewellers",
-      "merchant": "Raja Jewellers",
-      "validFrom": "2026-11-14",
-      "validUntil": "2026-12-16",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4155",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4155",
-      "lastReviewedAt": "2026-12-16T12:50:35.561Z",
-      "status": "active",
-      "imageUrl": "/offer-images/6c36d643a494.webp",
-      "discountPct": 45,
-      "installmentMonths": 12,
-      "offerType": "installment",
-      "firstSeenAt": "2026-09-28T08:18:52.368Z"
-    },
-    {
       "id": "hnb-4187",
       "cardId": "hnb-credit-cards",
       "title": "25% off on Selected Items + Up to 12 months 0% installment at Alankara Jewellery",
@@ -42659,26 +42498,6 @@
       "discountPct": 10,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-2529",
-      "cardId": "hnb-credit-cards",
-      "title": "50% off on Total bill above LKR 4,000",
-      "category": "other",
-      "description": "50% off on Total bill above LKR 4,000",
-      "merchant": "Pizza Hut New",
-      "validUntil": "2026-12-16",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/2529",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/2529",
-      "lastReviewedAt": "2026-12-16T12:50:35.561Z",
-      "status": "active",
-      "imageUrl": "/offer-images/b89e825e01aa.webp",
-      "discountPct": 50,
-      "offerType": "discount",
-      "firstSeenAt": "2026-08-31T08:11:25.432Z"
     },
     {
       "id": "hnb-69",
@@ -53449,26 +53268,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4915",
-      "cardId": "hnb-credit-cards",
-      "title": "15% off on bills above LKR 10,000 at Jazzy Footwear",
-      "category": "fashion",
-      "description": "15% off on bills above LKR 10,000 at Jazzy Footwear",
-      "merchant": "Jazzy Footwear",
-      "validUntil": "2026-12-16",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4915",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4915",
-      "lastReviewedAt": "2026-12-16T12:50:35.561Z",
-      "status": "active",
-      "imageUrl": "/offer-images/f784c8c3618f.webp",
-      "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4755",
       "cardId": "hnb-credit-cards",
       "title": "20% off at TOFO",
@@ -53685,46 +53484,6 @@
       "status": "active",
       "imageUrl": "/offer-images/e55ba5b45f16.webp",
       "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4750",
-      "cardId": "hnb-credit-cards",
-      "title": "15% off at The Cult Original",
-      "category": "other",
-      "description": "15% off at The Cult Original",
-      "merchant": "The Cult Original",
-      "validUntil": "2026-12-16",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4750",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4750",
-      "lastReviewedAt": "2026-12-16T12:50:35.561Z",
-      "status": "active",
-      "imageUrl": "/offer-images/3dd4ae604261.webp",
-      "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4751",
-      "cardId": "hnb-debit-cards",
-      "title": "15% off at The Cult Original",
-      "category": "other",
-      "description": "15% off at The Cult Original",
-      "merchant": "The Cult Original",
-      "validUntil": "2026-12-16",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4751",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4751",
-      "lastReviewedAt": "2026-12-16T12:50:35.561Z",
-      "status": "active",
-      "imageUrl": "/offer-images/3dd4ae604261.webp",
-      "discountPct": 15,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
@@ -55245,46 +55004,6 @@
       "lastReviewedAt": "2026-12-16T12:50:35.561Z",
       "status": "active",
       "imageUrl": "/offer-images/ad76ada9c64c.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4761",
-      "cardId": "hnb-credit-cards",
-      "title": "15% off at Jenitas",
-      "category": "other",
-      "description": "15% off at Jenitas",
-      "merchant": "Jenitas",
-      "validUntil": "2026-12-16",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4761",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4761",
-      "lastReviewedAt": "2026-12-16T12:50:35.561Z",
-      "status": "active",
-      "imageUrl": "/offer-images/842ed2d4f10b.webp",
-      "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4762",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Jenitas",
-      "category": "other",
-      "description": "10% off at Jenitas",
-      "merchant": "Jenitas",
-      "validUntil": "2026-12-16",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4762",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4762",
-      "lastReviewedAt": "2026-12-16T12:50:35.561Z",
-      "status": "active",
-      "imageUrl": "/offer-images/842ed2d4f10b.webp",
       "discountPct": 10,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
