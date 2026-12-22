@@ -10685,29 +10685,6 @@
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
     {
-      "id": "seylan-3293fb917ffa",
-      "bankId": "seylan",
-      "cardId": "seylan-credit-cards",
-      "title": "AMANTE 25% off for Credit Cards & 10% off Debit Cards",
-      "category": "fashion",
-      "description": "25% discount for Seylan credit cards and 10% discount for debit cards on total bill at AMANTE outlets. Maximum transaction limit Rs. 50,000. Valid for one transaction per card during promotion period.",
-      "merchant": "AMANTE",
-      "validFrom": "2026-12-20",
-      "validUntil": "2026-12-21",
-      "termsLink": "https://www.seylan.lk/amante-1/",
-      "sourceUrl": "https://www.seylan.lk/amante-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 50000,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
       "id": "seylan-9806a859ab56",
       "bankId": "seylan",
       "cardId": "seylan-credit-cards",
@@ -17372,30 +17349,6 @@
         "debit"
       ],
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "seylan-f07f914ba025",
-      "bankId": "seylan",
-      "cardId": "seylan-credit-cards",
-      "title": "KANDYGS 15% off on Total Bill",
-      "category": "dining",
-      "description": "15% off on total bill at KANDYGS restaurants with your Seylan Cards",
-      "merchant": "KANDYGS",
-      "validFrom": "2026-12-18",
-      "validUntil": "2026-12-21",
-      "termsLink": "https://www.seylan.lk/kandygs-1/",
-      "sourceUrl": "https://www.seylan.lk/kandygs-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "discountPct": 15,
-      "minSpend": 5000,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "eligibilityNote": "Valid for bills over Rs.5,000/-",
-      "offerType": "discount",
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
     },
     {
       "id": "seylan-a840660b6a59",
@@ -30317,28 +30270,6 @@
       "cardTypes": [
         "credit"
       ],
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-ea5545146b78",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "Rich Look",
-      "category": "fashion",
-      "description": "20% discount at Rich Look",
-      "merchant": "Rich Look",
-      "validFrom": "2026-12-12",
-      "validUntil": "2026-12-21",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 20,
-      "validDays": [
-        "fri",
-        "sat"
-      ],
-      "offerType": "discount",
       "firstSeenAt": "2026-12-21T08:29:05.684Z"
     },
     {
@@ -55013,90 +54944,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4746",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Hemantha Textiles",
-      "category": "fashion",
-      "description": "20% off at Hemantha Textiles",
-      "merchant": "Hemantha Textiles",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4746",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4746",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/6799c9d55110.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4747",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Hemantha Textiles",
-      "category": "fashion",
-      "description": "10% off at Hemantha Textiles",
-      "merchant": "Hemantha Textiles",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4747",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4747",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/6799c9d55110.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4748",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at OPAL Fashion",
-      "category": "fashion",
-      "description": "20% off at OPAL Fashion",
-      "merchant": "OPAL Fashion new",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4748",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4748",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/e55ba5b45f16.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4749",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at OPAL Fashion",
-      "category": "fashion",
-      "description": "10% off at OPAL Fashion",
-      "merchant": "OPAL Fashion new",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4749",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4749",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/e55ba5b45f16.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4649",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -55894,27 +55741,6 @@
       "status": "active",
       "imageUrl": "/offer-images/b849647eb120.webp",
       "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4847",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Hemara Rich Look",
-      "category": "other",
-      "description": "20% off at Hemara Rich Look",
-      "merchant": "Hemara",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4847",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4847",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/054b3c392abf.webp",
-      "discountPct": 20,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
@@ -56987,48 +56813,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4809",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "15% off at Nesh Kids Store",
-      "category": "leisure",
-      "description": "15% off at Nesh Kids Store",
-      "merchant": "Nesh Kids Store",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4809",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4809",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/43f37acb1716.webp",
-      "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4810",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Nesh Kids Store",
-      "category": "leisure",
-      "description": "10% off at Nesh Kids Store",
-      "merchant": "Nesh Kids Store",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4810",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4810",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/43f37acb1716.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4817",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -57367,27 +57151,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4846",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at New Ragee Fashion",
-      "category": "fashion",
-      "description": "20% off at New Ragee Fashion",
-      "merchant": "Ragee Fashion",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4846",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4846",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/7f676f93d3d2.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4848",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -57426,48 +57189,6 @@
       "status": "active",
       "imageUrl": "/offer-images/a06f6748fb5a.webp",
       "discountPct": 65,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4850",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Cinnaroo",
-      "category": "other",
-      "description": "20% off at Cinnaroo",
-      "merchant": "Cinnaroo",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4850",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4850",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/c6c0aed9f103.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4851",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "15% off at Cinnaroo",
-      "category": "other",
-      "description": "15% off at Cinnaroo",
-      "merchant": "Cinnaroo",
-      "validUntil": "2026-12-21",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4851",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4851",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/c6c0aed9f103.webp",
-      "discountPct": 15,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
