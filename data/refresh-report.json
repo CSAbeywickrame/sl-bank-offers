@@ -1,18 +1,18 @@
 {
-  "runAt": "2026-12-22T00:56:39.478Z",
+  "runAt": "2026-12-23T02:20:24.629Z",
   "tokensUsed": {
-    "input": 0,
-    "output": 0
+    "input": 134073,
+    "output": 11707
   },
   "banks": {
-    "commercial-bank": {
-      "status": "fetch-failed",
+    "boc": {
+      "status": "updated",
       "sources": [
-        "https://www.combank.lk/rewards-promotions"
+        "https://www.boc.lk/personal-banking/card-offers"
       ],
-      "message": "HTTP 403",
-      "extracted": 0,
-      "reused": 0
+      "offersWritten": 66,
+      "extracted": 52,
+      "reused": 12
     }
   }
 }

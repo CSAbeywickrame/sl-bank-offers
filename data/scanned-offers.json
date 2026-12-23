@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T08:29:05.684Z",
+  "updatedAt": "2026-12-23T02:20:24.629Z",
   "offers": [
     {
       "id": "commercial-bank-ed763aa509fc",
@@ -1234,260 +1234,6 @@
       "lastReviewedAt": "2026-08-18T06:36:49.877Z",
       "status": "active",
       "offerType": "other",
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-5ef8161c5fa4",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "The Swiss Residence 40% OFF",
-      "category": "hotels",
-      "description": "40% off for BOC Credit & Debit Cardholders at The Swiss Residence",
-      "merchant": "The Swiss Residence",
-      "validFrom": "2026-05-20",
-      "validUntil": "2026-12-30",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/the-swiss-residence/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/the-swiss-residence/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 40,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-aa20fe333ade",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Sennya Resort 35% OFF",
-      "category": "hotels",
-      "description": "35% off for BOC Credit & Debit Cardholders at Sennya Resort",
-      "merchant": "Sennya Resort",
-      "validFrom": "2026-07-01",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/sennya-resort/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/sennya-resort/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 35,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-80b52143f352",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Lavanga Resort & Spa - 30% OFF Suite Rooms",
-      "category": "hotels",
-      "description": "30% off suite rooms & 25% off standard rooms for BOC Credit & Debit Cardholders",
-      "merchant": "Lavanga Resort & Spa",
-      "validFrom": "2026-06-01",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lavanga-resort-spa/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lavanga-resort-spa/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 30,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-9e621fac8ac3",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Era Beach Thalpe 20% OFF",
-      "category": "hotels",
-      "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
-      "merchant": "Era Beach Thalpe",
-      "validFrom": "2026-01-01",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/era-beach-thalpe/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/era-beach-thalpe/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-a1900321476e",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Joe's Resort Unawatuna 20% OFF",
-      "category": "hotels",
-      "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
-      "merchant": "Joe's Resort Unawatuna",
-      "validFrom": "2026-01-01",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/joes-resort-unawatuna/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/joes-resort-unawatuna/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-421bb72c6f8a",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Lotus Estate Colombo 20% OFF",
-      "category": "hotels",
-      "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
-      "merchant": "Lotus Estate Colombo",
-      "validFrom": "2026-01-01",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lotus-estate-colombo/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lotus-estate-colombo/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-ad2ae91c2bc1",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "20% OFF at Joe's Resort Bentota",
-      "category": "hotels",
-      "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
-      "merchant": "Joe's Resort Bentota",
-      "validFrom": "2026-01-01",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/joes-resort-bentota/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/joes-resort-bentota/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-7f3a00d25d3b",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Siddhalepa Ayurveda Hospital 20% OFF",
-      "category": "health",
-      "description": "20% discount on room rates for in-patients when paying with a BOC credit card",
-      "merchant": "Siddhalepa Ayurveda Hospital",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/health-beauty/siddhalepa-ayurveda-hospital/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/health-beauty/siddhalepa-ayurveda-hospital/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-b3462922855f",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Siddhalepa Clinics 15% OFF",
-      "category": "health",
-      "description": "15% off on treatment bills over Rs.10,000/- when paid with a BOC credit card",
-      "merchant": "Siddhalepa Clinics",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/health-beauty/siddhalepa-clinics/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/health-beauty/siddhalepa-clinics/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 15,
-      "minSpend": 10000,
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-8c84cd17bbcd",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Experience Korea in style: Exclusive offers on iconic attractions",
-      "category": "travel",
-      "description": "Up to 30% off for BOC Visa Cardholders on iconic attractions in Korea",
-      "merchant": "BOC Visa",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-korea-in-style-exclusive-offers-on-iconic-attractions/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-korea-in-style-exclusive-offers-on-iconic-attractions/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 30,
-      "cardNetworks": [
-        "visa"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-91412d4e3446",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Discover Singapore with Visa: Exclusive June Privileges Awaits",
-      "category": "travel",
-      "description": "Up to 20% off for BOC Visa Cardholders on retail and leisure experiences in Singapore",
-      "merchant": "Visa",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/discover-singapore-with-visa-exclusive-june-privileges-awaits/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/discover-singapore-with-visa-exclusive-june-privileges-awaits/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "cardNetworks": [
-        "visa"
-      ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "boc-b9c953a1c267",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Experience Thailand: An Iconic Visa Destination",
-      "category": "travel",
-      "description": "Up to 30% off for BOC Visa Cardholders",
-      "validUntil": "2026-12-31",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-thailand-an-iconic-visa-destination/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-thailand-an-iconic-visa-destination/product/",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 30,
-      "cardNetworks": [
-        "visa"
-      ],
       "firstSeenAt": "2026-08-18T06:36:49.877Z"
     },
     {
@@ -10638,32 +10384,6 @@
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
     {
-      "id": "seylan-e2c6a36432c8",
-      "bankId": "seylan",
-      "cardId": "seylan-credit-cards",
-      "title": "Cool Planet 25% off for Credit Cards, 10% off for Debit Cards",
-      "category": "fashion",
-      "description": "25% off on total bill for credit cards, 10% off on total bill for debit cards at Cool Planet, Exibit, Nick Nack, Moonstone and Forever 21 outlets",
-      "merchant": "Cool Planet, Exibit, Nick Nack, Moonstone, Forever 21",
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-22",
-      "termsLink": "https://www.seylan.lk/cool-planet-1/",
-      "sourceUrl": "https://www.seylan.lk/cool-planet-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 12500,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "cardTiers": [
-        "classic"
-      ],
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
       "id": "seylan-531642fae864",
       "bankId": "seylan",
       "cardId": "seylan-credit-cards",
@@ -11523,34 +11243,6 @@
         "debit"
       ],
       "discountPct": 25,
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "seylan-0381e6196cfc",
-      "bankId": "seylan",
-      "cardId": "seylan-credit-cards",
-      "title": "STING - 20% off for Credit Cards, 10% off for Debit Cards",
-      "category": "fashion",
-      "description": "20% off on total bill for Seylan Credit Cards, 10% off on total bill for Seylan Debit Cards at STING clothing outlets.",
-      "merchant": "STING",
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-22",
-      "termsLink": "https://www.seylan.lk/sting-1/",
-      "sourceUrl": "https://www.seylan.lk/sting-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "validDays": [
-        "wed",
-        "thu",
-        "fri",
-        "sat"
-      ],
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
     {
@@ -12636,29 +12328,6 @@
       ],
       "offerType": "discount",
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "seylan-3f703763e6c6",
-      "bankId": "seylan",
-      "cardId": "seylan-credit-cards",
-      "title": "Style Spring & Summer - December Offer",
-      "category": "fashion",
-      "description": "25% off for Credit Cards and 10% off for Debit Cards at Style. Valid online and in-store with promo codes SSEY25 (Credit) and SSEY10 (Debit). Excludes gift vouchers, already discounted items, cosmetics, surgical masks, and KN95 masks.",
-      "merchant": "Style",
-      "validFrom": "2026-12-05",
-      "validUntil": "2026-12-22",
-      "termsLink": "https://www.seylan.lk/seylan%20cards/promotions/style/spring-summer/",
-      "sourceUrl": "https://www.seylan.lk/seylan%20cards/promotions/style/spring-summer/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 50000,
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
     },
     {
       "id": "seylan-b6c3e25596a7",
@@ -30229,28 +29898,6 @@
       "firstSeenAt": "2026-12-21T08:29:05.684Z"
     },
     {
-      "id": "ndb-1aada5234332",
-      "bankId": "ndb",
-      "cardId": "ndb-credit-cards",
-      "title": "30% Savings on Credit & 25% on Debit Cards",
-      "category": "fashion",
-      "description": "30% savings on credit cards and 25% savings on debit cards at Adeaz Fashion on specific dates.",
-      "merchant": "Adeaz Fashion",
-      "validFrom": "2026-12-20",
-      "validUntil": "2026-12-22",
-      "termsLink": "https://www.ndbbank.com/cards/card-offers",
-      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "discountPct": 30,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
       "id": "ndb-02dd22a8a88e",
       "bankId": "ndb",
       "cardId": "ndb-credit-cards",
@@ -30270,72 +29917,6 @@
       "cardTypes": [
         "credit"
       ],
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-296efed8ca1b",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "Domingo's",
-      "category": "dining",
-      "description": "25% discount at Domingo's",
-      "merchant": "Domingo's",
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-22",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 25,
-      "validDays": [
-        "mon",
-        "tue"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-c2641cb87520",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "lurreli",
-      "category": "fashion",
-      "description": "20% discount at lurreli",
-      "merchant": "lurreli",
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-22",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 20,
-      "validDays": [
-        "mon",
-        "tue"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-148f70365fce",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "Nadiya's Textile",
-      "category": "fashion",
-      "description": "20% discount at Nadiya's Textile",
-      "merchant": "Nadiya's Textile",
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-22",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 20,
-      "validDays": [
-        "mon",
-        "tue"
-      ],
-      "offerType": "discount",
       "firstSeenAt": "2026-12-21T08:29:05.684Z"
     },
     {
@@ -33316,37 +32897,6 @@
       "lastReviewedAt": "2026-12-21T08:29:05.684Z",
       "status": "active",
       "imageUrl": "/offer-images/60f832cb1275.webp",
-      "offerType": "discount",
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "sampath-3554",
-      "bankId": "sampath",
-      "cardId": "sampath-credit-cards",
-      "title": "Up to 15% Discount at Burley's",
-      "category": "dining",
-      "description": "Offer 1: 15% OFF on Food for Dine in & Take Away at Burley's - Colombo 04 & Nugegoda for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers Offer 2: 10% OFF on Food for Dine in & Take Away at Burley's - Colombo 04 & Nugegoda for all Sampath Mastercard, Visa Debit Cardholders",
-      "merchant": "Burley's",
-      "validFrom": "2026-11-01",
-      "validUntil": "2026-12-22",
-      "discountPct": 15,
-      "cardNetworks": [
-        "visa",
-        "mastercard",
-        "amex"
-      ],
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "cardTiers": [
-        "platinum"
-      ],
-      "termsLink": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-      "sourceUrl": "https://www.sampath.lk/sampath-cards/credit-card-offer?firstTab=dining",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/730ff72d609a.webp",
       "offerType": "discount",
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
@@ -48126,28 +47676,6 @@
       "firstSeenAt": "2026-09-28T08:18:52.368Z"
     },
     {
-      "id": "hnb-4154",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "15% off on HB & FB basis at Sigiriana Resorts Dambulla",
-      "category": "hotels",
-      "description": "15% off on HB & FB basis at Sigiriana Resorts Dambulla",
-      "merchant": "Sigiriana Resorts Dambulla",
-      "validFrom": "2026-11-01",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4154",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4154",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/2adb8636b7f1.webp",
-      "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-09-28T08:18:52.368Z"
-    },
-    {
       "id": "hnb-4174",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -50430,69 +49958,6 @@
       "installmentMonths": 6,
       "offerType": "installment",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4416",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off on Cakes, Flowers, and Fruit Baskets at Lassana.com",
-      "category": "other",
-      "description": "20% off on Cakes, Flowers, and Fruit Baskets at Lassana.com",
-      "merchant": "Lassana.com",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4416",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4416",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/236c75a8c564.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4089",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "15% off on Cakes & Flowers at Wishque.com",
-      "category": "other",
-      "description": "15% off on Cakes & Flowers at Wishque.com",
-      "merchant": "Wishque.com",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4089",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4089",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/5695be2b9e9f.webp",
-      "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-09-21T07:41:38.845Z"
-    },
-    {
-      "id": "hnb-4090",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off on Cakes & Flowers at Wishque.com",
-      "category": "other",
-      "description": "10% off on Cakes & Flowers at Wishque.com",
-      "merchant": "Wishque.com",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4090",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4090",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/5695be2b9e9f.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-09-21T07:41:38.845Z"
     },
     {
       "id": "hnb-4515",
@@ -54818,132 +54283,6 @@
       "firstSeenAt": "2026-11-02T08:56:46.996Z"
     },
     {
-      "id": "hnb-4856",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "25% off at Crocodile",
-      "category": "other",
-      "description": "25% off at Crocodile",
-      "merchant": "New Crocodile",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4856",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4856",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/e9d734f4d372.webp",
-      "discountPct": 25,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4857",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Crocodile",
-      "category": "other",
-      "description": "10% off at Crocodile",
-      "merchant": "New Crocodile",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4857",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4857",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/e9d734f4d372.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4858",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "25% off at Emerald",
-      "category": "other",
-      "description": "25% off at Emerald",
-      "merchant": "Emerald",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4858",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4858",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/bccb7911e303.webp",
-      "discountPct": 25,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4859",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Emerald",
-      "category": "other",
-      "description": "10% off at Emerald",
-      "merchant": "Emerald",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4859",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4859",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/bccb7911e303.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4860",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "25% off at SWX - Shirtworks",
-      "category": "other",
-      "description": "25% off at SWX - Shirtworks",
-      "merchant": "SWX - Shirtworks",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4860",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4860",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/501dc30b4866.webp",
-      "discountPct": 25,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4861",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at SWX - Shirtworks",
-      "category": "other",
-      "description": "10% off at SWX - Shirtworks",
-      "merchant": "SWX - Shirtworks",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4861",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4861",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/501dc30b4866.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4649",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -54982,48 +54321,6 @@
       "status": "active",
       "imageUrl": "/offer-images/be709321fbc2.webp",
       "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4852",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Street82",
-      "category": "other",
-      "description": "20% off at Street82",
-      "merchant": "Street82",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4852",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4852",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/9fb6c9ba37d3.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4853",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "15% off at Street82",
-      "category": "other",
-      "description": "15% off at Street82",
-      "merchant": "Street82",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4853",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4853",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/9fb6c9ba37d3.webp",
-      "discountPct": 15,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
@@ -55070,48 +54367,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4854",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Super Kids",
-      "category": "leisure",
-      "description": "20% off at Super Kids",
-      "merchant": "SUPER KIDS NEW",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4854",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4854",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/9f7ed214e0da.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4855",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Super Kids",
-      "category": "leisure",
-      "description": "10% off at Super Kids",
-      "merchant": "SUPER KIDS NEW",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4855",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4855",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/9f7ed214e0da.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4605",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -55130,27 +54385,6 @@
       "status": "active",
       "imageUrl": "/offer-images/0257e7b7c79d.webp",
       "discountPct": 25,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4635",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Leading Touch",
-      "category": "other",
-      "description": "20% off at Leading Touch",
-      "merchant": "Leading Touch - J.S.Apparel",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4635",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4635",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/ed6cd9898294.webp",
-      "discountPct": 20,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
@@ -56855,48 +56089,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4839",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Sarathchandra Textiles",
-      "category": "fashion",
-      "description": "20% off at Sarathchandra Textiles",
-      "merchant": "Sarathchandra Textiles",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4839",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4839",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/1c557b754277.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4840",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Sarathchandra Textiles",
-      "category": "fashion",
-      "description": "10% off at Sarathchandra Textiles",
-      "merchant": "Sarathchandra Textiles",
-      "validUntil": "2026-12-22",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4840",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4840",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/1c557b754277.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4583",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -57656,6 +56848,1615 @@
       "discountPct": 20,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
+    },
+    {
+      "id": "boc-5ef8161c5fa4",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "The Swiss Residence 40% OFF",
+      "category": "hotels",
+      "description": "40% off for BOC Credit & Debit Cardholders at The Swiss Residence",
+      "merchant": "The Swiss Residence",
+      "validFrom": "2026-05-20",
+      "validUntil": "2026-12-30",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/the-swiss-residence/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/the-swiss-residence/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 40,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-b4f763d6571f",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Anantaya Resort & Spa Up to 40% Off",
+      "category": "hotels",
+      "description": "Up to 40% off on room categories at Anantaya Resort & Spa for BOC Credit & Debit Cardholders. Weekdays (Sun-Thu): 40% off on all room categories from the rack rate. Weekends (Fri-Sat), Public & Bank Holidays, and Long Weekends: 30% off on all room categories from the rack rate.",
+      "merchant": "Anantaya Resort & Spa",
+      "validFrom": "2026-11-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/anantaya-resort-spa/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/anantaya-resort-spa/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 40,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "cardTiers": [
+        "classic",
+        "gold",
+        "platinum",
+        "signature",
+        "infinite",
+        "world",
+        "premium",
+        "corporate"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-eabef54f4412",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Anantaya Resort & Spa - Up to 40% OFF",
+      "category": "hotels",
+      "description": "Up to 40% off on room categories at Anantaya Resort & Spa for BOC Credit & Debit Cardholders. Weekdays (Sun-Thu): 40% off on all room categories from rack rate. Weekends (Fri-Sat), Public & Bank Holidays, and Long Weekends: 30% off on all room categories from rack rate.",
+      "merchant": "Anantaya Resort & Spa",
+      "validFrom": "2026-11-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/anantaya-resort-spa-1/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/anantaya-resort-spa-1/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 40,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "cardTiers": [
+        "classic"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-e06600858f9a",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Anantaya Resort & Spa - 30% OFF Weekends",
+      "category": "hotels",
+      "description": "30% off on room categories at Anantaya Resort & Spa for BOC Credit & Debit Cardholders on weekends, public holidays, and long weekends.",
+      "merchant": "Anantaya Resort & Spa",
+      "validFrom": "2026-11-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/anantaya-resort-spa-1/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/anantaya-resort-spa-1/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 30,
+      "validDays": [
+        "fri",
+        "sat"
+      ],
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "cardTiers": [
+        "classic"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-aa20fe333ade",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Sennya Resort 35% OFF",
+      "category": "hotels",
+      "description": "35% off for BOC Credit & Debit Cardholders at Sennya Resort",
+      "merchant": "Sennya Resort",
+      "validFrom": "2026-07-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/sennya-resort/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/sennya-resort/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 35,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-c6488b4e9c3e",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "The Royal Peak Resort 35% OFF",
+      "category": "hotels",
+      "description": "35% off accommodation at The Royal Peak Resort for BOC Credit & Debit Cardholders",
+      "merchant": "The Royal Peak Resort",
+      "validFrom": "2026-09-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/the-royal-peak-resort/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/the-royal-peak-resort/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 35,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "cardTiers": [
+        "classic",
+        "gold",
+        "platinum",
+        "signature",
+        "infinite",
+        "world",
+        "premium",
+        "corporate"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-80b52143f352",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Lavanga Resort & Spa - 30% OFF Suite Rooms",
+      "category": "hotels",
+      "description": "30% off suite rooms & 25% off standard rooms for BOC Credit & Debit Cardholders",
+      "merchant": "Lavanga Resort & Spa",
+      "validFrom": "2026-06-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lavanga-resort-spa/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lavanga-resort-spa/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 30,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-3f5fc85a08f3",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Findmyfare 20% OFF",
+      "category": "travel",
+      "description": "Flat 20% off on base fare to any destination on any airline for BOC Credit & Debit Cardholders",
+      "merchant": "Findmyfare",
+      "validFrom": "2026-11-01",
+      "validUntil": "2027-07-31",
+      "termsLink": "https://www.findmyfare.com/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/findmyfare/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "cardTiers": [
+        "classic"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-9e621fac8ac3",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Era Beach Thalpe 20% OFF",
+      "category": "hotels",
+      "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
+      "merchant": "Era Beach Thalpe",
+      "validFrom": "2026-01-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/era-beach-thalpe/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/era-beach-thalpe/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-66cdf3660b37",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Uppuveli Beach By DSK",
+      "category": "hotels",
+      "description": "20% off on full board basis for BOC Credit & Debit Cardholders",
+      "merchant": "Uppuveli Beach By DSK",
+      "validFrom": "2026-10-01",
+      "validUntil": "2027-03-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/uppuveli-beach-by-dsk/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/uppuveli-beach-by-dsk/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 20,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-a1900321476e",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Joe's Resort Unawatuna 20% OFF",
+      "category": "hotels",
+      "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
+      "merchant": "Joe's Resort Unawatuna",
+      "validFrom": "2026-01-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/joes-resort-unawatuna/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/joes-resort-unawatuna/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-ad2ae91c2bc1",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "20% OFF at Joe's Resort Bentota",
+      "category": "hotels",
+      "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
+      "merchant": "Joe's Resort Bentota",
+      "validFrom": "2026-01-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/joes-resort-bentota/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/joes-resort-bentota/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-421bb72c6f8a",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Lotus Estate Colombo 20% OFF",
+      "category": "hotels",
+      "description": "20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
+      "merchant": "Lotus Estate Colombo",
+      "validFrom": "2026-01-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lotus-estate-colombo/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lotus-estate-colombo/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-118abd97b09c",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Andriyala, Haputale - 20% OFF",
+      "category": "hotels",
+      "description": "20% off on room bookings for BOC Credit & Debit Cardholders. Available for all room categories with Room Only (RO), Bed & Breakfast (BB), and Half Board (HB) meal plans.",
+      "merchant": "Andriyala, Haputale",
+      "validFrom": "2026-11-05",
+      "validUntil": "2027-03-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/andriyala-haputale/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/andriyala-haputale/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-1760897b8c46",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Arika Villa 15% OFF",
+      "category": "leisure",
+      "description": "15% off for BOC Credit & Debit Cardholders at Arika Villa",
+      "merchant": "Arika Villa",
+      "validFrom": "2026-12-18",
+      "validUntil": "2027-04-30",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/arika-villa/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/arika-villa/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-b63fc4480824",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Windy Hills Glamping",
+      "category": "leisure",
+      "description": "15% off for BOC Credit & Debit Cardholders",
+      "merchant": "Windy Hills Glamping",
+      "validFrom": "2026-12-18",
+      "validUntil": "2027-03-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/windy-hills-glamping/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/windy-hills-glamping/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-18570f90e3f9",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "GR Plaza 15% OFF",
+      "category": "hotels",
+      "description": "15% off on room bookings for BOC Credit and Debit cardholders",
+      "merchant": "GR Plaza",
+      "validFrom": "2026-11-20",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/gr-plaza/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/gr-plaza/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-6c161020df72",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Cargills Food City 25% OFF",
+      "category": "supermarket",
+      "description": "25% off on Fresh Vegetables, Fruits & Seafood for BOC Credit Cardholders on 02nd, 06th, 09th, 23rd, 27th & 30th December 2026. Min. Bill Value: Rs.4,000/-. Max. Discount: Rs.1,000/-. Max. Qty of 5kg / 5 Units Per Bill. One Transaction Per Card / Per Day.",
+      "merchant": "Cargills Food City",
+      "validUntil": "2026-12-30",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/supermarkets/cargills-food-city/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/supermarkets/cargills-food-city/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 25,
+      "minSpend": 4000,
+      "maxDiscountAmount": 1000,
+      "validDays": [
+        "mon",
+        "wed",
+        "sat"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-8ea7572a71cd",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Softlogic Glomark 25% OFF",
+      "category": "supermarket",
+      "description": "25% off on total bill for BOC Credit Cards (15% off for Debit Cards) on 13th & 27th December 2026 in-stores and online. Minimum bill value Rs. 7,500. Maximum discount Rs. 5,000 for credit cards, Rs. 3,000 for debit cards. Maximum 5 units/5 kg SKU per transaction. Excludes milk powder, eggs, OTC products, milk foods, malt, infant food, hot food, sugar, flour, rice, pulses, coconuts, liquor, tobacco, gift vouchers, electronics, pharmaceuticals, flowers, furniture and hampers.",
+      "merchant": "Softlogic Glomark",
+      "validUntil": "2026-12-27",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/supermarkets/softlogic-glomark/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/supermarkets/softlogic-glomark/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 25,
+      "minSpend": 7500,
+      "maxDiscountAmount": 5000,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-f223bc9a1f3a",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Keells 25% OFF",
+      "category": "supermarket",
+      "description": "25% off on Fresh Vegetables, Fruits, Seafood & Meat for BOC Credit Cardholders on Thursdays from 3rd to 31st December 2026. Minimum bill value Rs. 5,000/-. Maximum discount Rs. 1,250/-. Maximum 3kg & 3 units allowed. One transaction per cardholder per day. Excludes packeted vegetables, fruits & seafood, packeted chicken, processed meat items and roast chicken.",
+      "merchant": "Keells",
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/supermarkets/keells/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/supermarkets/keells/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 25,
+      "minSpend": 5000,
+      "maxDiscountAmount": 1250,
+      "validDays": [
+        "thu"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-3c7d1e10468b",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "20% OFF on Selected Dairy Products at SPAR Supermarket",
+      "category": "supermarket",
+      "description": "20% off on Selected Dairy Products for BOC Credit Cardholders including chilled butters & margarines, chilled cheese, chilled milk & cream, chilled pates & dips, chilled yoghurt, and frozen dessert (ice cream). Valid on Thursdays. Minimum bill Rs. 5,000. Maximum 3 kg/units per bill. One transaction per card per day.",
+      "merchant": "SPAR Supermarket",
+      "validUntil": "2026-12-24",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/supermarkets/spar-supermarket/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/supermarkets/spar-supermarket/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "minSpend": 5000,
+      "maxDiscountAmount": 2000,
+      "validDays": [
+        "thu"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-89df02eca86c",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "10% OFF at Laugfs Supermarket",
+      "category": "supermarket",
+      "description": "10% off the total bill for BOC Credit Cardholders on Fridays. Minimum bill value Rs. 5,000. Maximum discount Rs. 1,500. Excludes liquor, tobacco, pharmaceuticals, gift vouchers, hampers, existing discounted products, utility bills, and gas cylinders. Maximum quantity per item: 3kg/units.",
+      "merchant": "Laugfs Supermarket",
+      "validUntil": "2026-12-25",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/supermarkets/laugfs-supermarket/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/supermarkets/laugfs-supermarket/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 10,
+      "minSpend": 5000,
+      "maxDiscountAmount": 1500,
+      "validDays": [
+        "fri"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-85cdfd0f45b4",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Mart 77 7.5% OFF",
+      "category": "supermarket",
+      "description": "7.5% off on selected items for BOC Credit & Debit Cardholders",
+      "merchant": "Mart 77",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/supermarkets/mart-77/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/supermarkets/mart-77/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 7.5,
+      "minSpend": 5000,
+      "maxDiscountAmount": 2500,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-37b272c4b016",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Hayleys Mobility 15% OFF",
+      "category": "automotive",
+      "description": "15% off on 7KW EV charges for BOC Credit & Debit Cardholders. 0% Interest Instalment Plans available for up to 60 months with BOC Credit Cards for eligible transactions.",
+      "merchant": "Hayleys Mobility",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/lifestyle/hayleys-mobility/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/lifestyle/hayleys-mobility/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "installmentMonths": 60,
+      "minSpend": 50000,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "cardTiers": [
+        "classic",
+        "gold",
+        "platinum",
+        "signature",
+        "infinite",
+        "world",
+        "premium",
+        "corporate"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-911cc2fa709a",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Hayleys Mobility 0% Interest Instalment Plan",
+      "category": "automotive",
+      "description": "0% Interest Instalment Plans for up to 60 months with BOC Credit Cards for Hayleys Mobility EV charges. Eligible transaction amount: Rs.50,000/- to Rs.2.5 Mn with applicable handling fees based on tenure.",
+      "merchant": "Hayleys Mobility",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/lifestyle/hayleys-mobility/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/lifestyle/hayleys-mobility/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 60,
+      "minSpend": 50000,
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-cbd4e1d91cd4",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Clove Republic 10% OFF",
+      "category": "home",
+      "description": "10% off on Premium Furniture, Decor & Elegant Interior Solutions for BOC Credit & Debit Cardholders",
+      "merchant": "Clove Republic",
+      "validFrom": "2026-09-17",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/lifestyle/clove-republic/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/lifestyle/clove-republic/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 10,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-030ea78f6fe5",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Daraz - Rush Hour EXTRA 15% OFF",
+      "category": "online",
+      "description": "Extra 15% discount sitewide for BOC Credit Cardholders from 25th (8PM) to 26th (2AM) December 2026. Minimum order value Rs.3,000/- with a maximum discount of Rs.750 per transaction. Limited to 1 redemption per cardholder during offer period. Not valid for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers and selected products. Bank voucher collection is mandatory.",
+      "merchant": "Daraz",
+      "validFrom": "2026-12-25",
+      "validUntil": "2026-12-26",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/online/daraz-rush-hour/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/online/daraz-rush-hour/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "minSpend": 3000,
+      "maxDiscountAmount": 750,
+      "cardTypes": [
+        "credit"
+      ],
+      "eligibilityNote": "BOC Credit Cardholders",
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-cc8e4962f6c5",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Neranjana Secret 15% OFF",
+      "category": "fashion",
+      "description": "15% off for BOC Credit & Debit Cardholders at Neranjana Secret",
+      "merchant": "Neranjana Secret",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/online/neranjana-secret/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/online/neranjana-secret/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-55632c186662",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Daraz EXTRA 10% OFF",
+      "category": "online",
+      "description": "Extra 10% discount sitewide on Daraz for BOC Credit & Debit Cardholders from 25th to 31st December 2026. Minimum Order Value: Rs. 5,000 (Credit Cards), Rs. 3,000 (Debit Cards). Maximum Discount: Rs. 1,000 (Credit Cards), Rs. 500 (Debit Cards). One redemption per cardholder during offer period. Bank voucher collection required at point of sale.",
+      "merchant": "Daraz",
+      "validFrom": "2026-12-25",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/online/daraz/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/online/daraz/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 10,
+      "minSpend": 5000,
+      "maxDiscountAmount": 1000,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-e36992ba51bd",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Crazy Jets",
+      "category": "travel",
+      "description": "Up to 12% off on base fare component of flight bookings for BOC Credit & Debit Cardholders",
+      "merchant": "Crazy Jets",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/online/crazy-jets/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/online/crazy-jets/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 12,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "cardTiers": [
+        "classic"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-30e80b411a03",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Mama Roma Cafe & Restaurant 20% OFF",
+      "category": "dining",
+      "description": "Enjoy 20% OFF with BOC Credit Cards on total food bill at Mama Roma Cafe & Restaurant. Dine in only. Maximum bill Rs. 20,000/-",
+      "merchant": "Mama Roma Cafe & Restaurant",
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/dining/mama-roma-cafe-restaurant/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/dining/mama-roma-cafe-restaurant/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 20,
+      "maxDiscountAmount": 4000,
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-46fb48bd69c3",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Chinese Lotus Lux 15% OFF",
+      "category": "dining",
+      "description": "15% off the Total Bill for BOC Credit & Debit Cardholders. Dine-in only.",
+      "merchant": "Chinese Lotus Lux",
+      "validFrom": "2026-10-09",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/dining/chinese-lotus-lux/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/dining/chinese-lotus-lux/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-7f3a00d25d3b",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Siddhalepa Ayurveda Hospital 20% OFF",
+      "category": "health",
+      "description": "20% discount on room rates for in-patients when paying with a BOC credit card",
+      "merchant": "Siddhalepa Ayurveda Hospital",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/health-beauty/siddhalepa-ayurveda-hospital/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/health-beauty/siddhalepa-ayurveda-hospital/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardTypes": [
+        "credit"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-b3462922855f",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Siddhalepa Clinics 15% OFF",
+      "category": "health",
+      "description": "15% off on treatment bills over Rs.10,000/- when paid with a BOC credit card",
+      "merchant": "Siddhalepa Clinics",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/health-beauty/siddhalepa-clinics/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/health-beauty/siddhalepa-clinics/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "minSpend": 10000,
+      "cardTypes": [
+        "credit"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-c56b0d003bb1",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Kusum Tyres & Wheel Alignment Centre",
+      "category": "automotive",
+      "description": "Up to 50% off the list price on selected tyre brands for BOC Credit Cardholders",
+      "merchant": "Kusum Tyres & Wheel Alignment Centre",
+      "validFrom": "2026-10-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/automobile/kusum-tyres-wheel-alignment-centre/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/automobile/kusum-tyres-wheel-alignment-centre/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 50,
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-d6b69dfb7488",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Toyota Lanka - Up to 70% Off on Automotive Services and Parts",
+      "category": "automotive",
+      "description": "Up to 70% savings on selected products and services including: 70% off Wheel Alignment with Tyre Purchases, 65% off Accelera & Pirelli Tyres, 33% off Yokohama & Otani Tyres, 25% off Essential Timing Belt Genuine Parts Kit, 15% off Genuine Parts & Motor Oil in Service or Repair, 10% off Auto Detailing & SAWA Inspection, Rs. 50,000 discount on Hybrid Batteries, Automatic Transmission Assembly & ABS Actuators.",
+      "merchant": "Toyota Lanka",
+      "validFrom": "2026-11-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/automobile/toyota-lanka/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/automobile/toyota-lanka/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 70,
+      "cardTypes": [
+        "credit"
+      ],
+      "cardTiers": [
+        "classic",
+        "gold",
+        "platinum",
+        "signature",
+        "infinite",
+        "world",
+        "premium",
+        "corporate"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-662c6e8ab886",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Toyotsu Lanka (Pvt) Ltd - Up to 40% Off",
+      "category": "automotive",
+      "description": "Up to 40% off on selected services and items including 10% on vehicle services (labour, parts & lubricants), 15% off CWORKS spare parts, 15% off MAK lubricants, and up to 40% discount on selected tyre brands. Special rates for body painting also available.",
+      "merchant": "Toyotsu Lanka (Pvt) Ltd",
+      "validFrom": "2026-09-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/automobile/toyotsu-lanka-pvt-ltd/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/automobile/toyotsu-lanka-pvt-ltd/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 40,
+      "cardTypes": [
+        "credit",
+        "debit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-00afa6f45f86",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Supreme Motor House - Up to 35% Off",
+      "category": "automotive",
+      "description": "Up to 35% off on selected automotive parts and products for BOC Credit Cardholders. KYB Shock Absorbers: 35% discount, Exedy Clutch Discs & Covers: 15% discount, VIC Japanese Oil Filters: 15% discount, All Lubricants: 15% discount, 555 Suspension Items: 10% discount, All Toyota Genuine Parts: 10% discount.",
+      "validFrom": "2026-10-05",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/automobile/supreme-motor-house/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/automobile/supreme-motor-house/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 35,
+      "cardTypes": [
+        "credit"
+      ],
+      "cardTiers": [
+        "classic",
+        "gold",
+        "platinum",
+        "signature",
+        "infinite",
+        "world",
+        "premium",
+        "corporate"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-659cdb732d85",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Home Appliances 0% Plan",
+      "category": "home",
+      "description": "Enjoy 0% interest installment plans for up to 60 months on home appliance purchases with BOC Credit Cards. Eligible transaction amount: Rs.50,000/- to Rs.2.5 Mn.",
+      "merchant": "Bank of Ceylon",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/zero-plans/home-appliances/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans/home-appliances/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 60,
+      "minSpend": 50000,
+      "maxDiscountAmount": 50000,
+      "cardTypes": [
+        "credit"
+      ],
+      "eligibilityNote": "BOC Credit Cards",
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-4287b84e4b4e",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Education 0% Plan",
+      "category": "other",
+      "description": "0% interest installment plans for up to 60 months on education expenses with BOC Credit Cards. Eligible transaction amount: Rs.50,000/- to Rs.2.5 Mn. Handling fees apply based on transaction amount and installment period.",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/zero-plans/education/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans/education/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 60,
+      "minSpend": 50000,
+      "cardTypes": [
+        "credit"
+      ],
+      "eligibilityNote": "BOC Credit Cards",
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-8abb6e948bcb",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Insurance 0% Plan",
+      "category": "other",
+      "description": "Enjoy 0% interest installment plans for up to 60 months on insurance premium payments with BOC Credit Cards. Eligible transaction amount: Rs. 50,000/- to Rs. 2.5 Mn.",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/zero-plans/insurance/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans/insurance/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 60,
+      "minSpend": 50000,
+      "maxDiscountAmount": 2500000,
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "cardTypes": [
+        "credit"
+      ],
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-86cf7cd29a4f",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Health 0% Plan",
+      "category": "health",
+      "description": "Enjoy 0% interest installment plans for up to 60 months on healthcare expenses with BOC Credit Cards. Eligible transaction amount: Rs.50,000/- to Rs.2.5 Mn.",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/zero-plans/health/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans/health/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 60,
+      "minSpend": 50000,
+      "cardTypes": [
+        "credit"
+      ],
+      "eligibilityNote": "Valid for BOC Credit Cards",
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-4d0a0c5c2959",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Solar 0% Plan",
+      "category": "home",
+      "description": "Enjoy 0% interest installment plans for up to 60 months on solar system purchases with BOC Credit Cards. Eligible transaction amount: Rs. 50,000/- to Rs. 2.5 Mn.",
+      "merchant": "Solar system suppliers",
+      "validFrom": "2024-01-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/zero-plans/solar/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans/solar/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 60,
+      "minSpend": 50000,
+      "maxDiscountAmount": 50000,
+      "cardTypes": [
+        "credit"
+      ],
+      "eligibilityNote": "Valid for BOC Credit Cards. Transaction amount between Rs. 50,000/- to Rs. 2.5 Mn.",
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-f75e811166fd",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Automobile 0% Plan",
+      "category": "automotive",
+      "description": "Enjoy 0% interest installment plans for up to 60 months on auto care expenses with BOC Credit Cards. Eligible transaction amount: Rs.50,000/- to Rs.2.5 Mn. Handling fees apply based on transaction amount and installment period.",
+      "validFrom": "2024-01-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/zero-plans/automobile/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans/automobile/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 60,
+      "minSpend": 50000,
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-b760688fc6d0",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Air Tickets 0% Plan",
+      "category": "travel",
+      "description": "0% interest installment plans for up to 60 months on air ticket purchases with BOC Credit Cards. Eligible transaction amount: Rs. 50,000/- to Rs. 2.5 Mn. Period handling fees apply based on tenure and transaction amount.",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/zero-plans/air-tickets/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans/air-tickets/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 60,
+      "minSpend": 50000,
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-921e584d72fe",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Textiles & Footwear 0% Plan",
+      "category": "fashion",
+      "description": "Enjoy 0% interest installment plans for 3 months on Textiles & Footwear with BOC Credit Cards. No Handling Fees.",
+      "validFrom": "2024-01-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/zero-plans/textiles-footwear/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans/textiles-footwear/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 3,
+      "minSpend": 20000,
+      "eligibilityNote": "Eligible transaction amount: Rs.20,000/- to Rs.49,999/-",
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "cardTypes": [
+        "credit"
+      ],
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-eddbe7359f1e",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Stationery 0% Plan",
+      "category": "other",
+      "description": "Enjoy 0% interest installment plans for 3 months on Stationery purchases with BOC Credit Cards. Eligible transaction amount: Rs. 20,000/- to Rs. 49,999/-. No handling fees.",
+      "merchant": "Stationery retailers",
+      "validFrom": "2024-01-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/zero-plans/stationery/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/zero-plans/stationery/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "installment",
+      "installmentMonths": 3,
+      "minSpend": 20000,
+      "maxDiscountAmount": 49999,
+      "cardTypes": [
+        "credit"
+      ],
+      "eligibilityNote": "Valid on eligible transaction amounts between Rs. 20,000/- to Rs. 49,999/-",
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-b5763e09e061",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Ministry of Crab - 20% OFF",
+      "category": "dining",
+      "description": "20% off on food for BOC Mastercard cardholders from 14th to 24th December 2026",
+      "merchant": "Ministry of Crab",
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-24",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/ministry-of-crab/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/ministry-of-crab/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-ba8589aa5f16",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "20% OFF IMORICH 1L Ice Cream Tubs at Keells Supermarkets",
+      "category": "supermarket",
+      "description": "20% off IMORICH 1L Ice Cream Tubs at Keells Supermarkets for BOC Mastercard cardholders from 15th to 29th December 2026",
+      "merchant": "Keells Supermarkets",
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-29",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/imorich/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/imorich/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-b8c684ce4290",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Noeline's Wellness 20% OFF",
+      "category": "health",
+      "description": "20% off on any wellness service for BOC Mastercard cardholders",
+      "merchant": "Noeline's Wellness",
+      "validFrom": "2026-11-20",
+      "validUntil": "2027-01-15",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/noelines-wellness/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/noelines-wellness/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 20,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-ff1a6d6b511f",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Crystal Jade 15% OFF",
+      "category": "dining",
+      "description": "15% off the Total Bill for BOC Mastercard Cardholders. Dine-in and takeaway only. Minimum bill Rs. 20,000. Discount cannot be combined with any other ongoing promotions, offers, or discounted products.",
+      "merchant": "Crystal Jade",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/crystal-jade/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/crystal-jade/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 15,
+      "minSpend": 20000,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-a87e72f31f00",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Delifrance 15% OFF",
+      "category": "dining",
+      "description": "15% off the Total Bill for BOC Mastercard Cardholders. Dine-in and takeaway only. Minimum bill Rs. 2,500/-",
+      "merchant": "Delifrance",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/delifrance-1/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/delifrance-1/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 15,
+      "minSpend": 2500,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "cardTiers": [
+        "classic"
+      ],
+      "eligibilityNote": "BOC Mastercard Cardholders",
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-806bc52a55eb",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Burger King 15% OFF",
+      "category": "dining",
+      "description": "15% off the total bill at Burger King for BOC Mastercard cardholders. Dine-in and takeaway only. Minimum bill Rs.3,000. Discount cannot be combined with other ongoing promotions or offers.",
+      "merchant": "Burger King",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/burger-king-1/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/burger-king-1/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "minSpend": 3000,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-541af15f619c",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Popeyes 15% OFF",
+      "category": "dining",
+      "description": "15% off the total bill for BOC Mastercard cardholders at Popeyes. Minimum bill Rs. 3,000. Dine-in and takeaway only. Discount cannot be combined with any other ongoing promotions or offers.",
+      "merchant": "Popeyes",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/popeyes-1/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/popeyes-1/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "minSpend": 3000,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-44e1cc5bd440",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Baskin Robbins 15% OFF",
+      "category": "dining",
+      "description": "15% off the total bill for BOC Mastercard cardholders at Baskin Robbins for dine-in and takeaway. Minimum bill Rs.1,500/-. Discount cannot be combined with any other ongoing promotions or offers.",
+      "merchant": "Baskin Robbins",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/baskin-robbins-1/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/baskin-robbins-1/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 15,
+      "minSpend": 1500,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-6122b12e460d",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Cloe Cafe 10% OFF",
+      "category": "dining",
+      "description": "10% off for BOC Mastercard cardholders on all dine-in orders from 20th to 26th December 2026.",
+      "merchant": "Cloe Cafe",
+      "validFrom": "2026-12-20",
+      "validUntil": "2026-12-26",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/cloe-cafe/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/cloe-cafe/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 10,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-b68423e1a0f3",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Shangri-La Health Club Annual Membership with Bonus Month",
+      "category": "health",
+      "description": "Enroll in an annual membership at Shangri-La Health Club and receive one bonus month free. Membership includes gym, swimming pool, group yoga, steam room, Jacuzzi, locker room, and six hours of complimentary parking. Additional benefits include 20% off at CHI The Spa, 10% savings at Capital Bar & Grill, Shang Palace and Central Restaurant, 15% savings on laundry services, and 10 complimentary pool passes for guests.",
+      "merchant": "Shangri-La Health Club Colombo",
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/shangri-la-health-club/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/shangri-la-health-club/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "bogo",
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "discountPct": 20,
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-4934af8120f0",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "BC Lifestyle Salon Services",
+      "category": "health",
+      "description": "Enjoy 10% off bills of LKR 10,000 and above for BOC Mastercard Cardholders from 25th to 31st December 2026.",
+      "merchant": "BC Lifestyle Salon Services",
+      "validFrom": "2026-12-25",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/bc-lifestyle-salon-services/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/bc-lifestyle-salon-services/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 10,
+      "minSpend": 10000,
+      "cardNetworks": [
+        "mastercard"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-8c84cd17bbcd",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Experience Korea in style: Exclusive offers on iconic attractions",
+      "category": "travel",
+      "description": "Up to 30% off for BOC Visa Cardholders on iconic attractions in Korea",
+      "merchant": "BOC Visa",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-korea-in-style-exclusive-offers-on-iconic-attractions/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-korea-in-style-exclusive-offers-on-iconic-attractions/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 30,
+      "cardNetworks": [
+        "visa"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-b9c953a1c267",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Experience Thailand: An Iconic Visa Destination",
+      "category": "travel",
+      "description": "Up to 30% off for BOC Visa Cardholders",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-thailand-an-iconic-visa-destination/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-thailand-an-iconic-visa-destination/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 30,
+      "cardNetworks": [
+        "visa"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-c9a3382d7a09",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Tap into a treat for yourself with your BOC Visa Card",
+      "category": "other",
+      "description": "Up to 25% off for BOC Visa Cardholders valid on Thursdays until 31st January 2027",
+      "merchant": "BOC",
+      "validUntil": "2027-01-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-a-treat-for-yourself-with-your-boc-visa-card/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-a-treat-for-yourself-with-your-boc-visa-card/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 25,
+      "validDays": [
+        "thu"
+      ],
+      "cardNetworks": [
+        "visa"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-7278037a01ce",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Tap into something delicious with your BOC Visa Card",
+      "category": "dining",
+      "description": "Up to 25% off for BOC Visa Cardholders valid on Thursdays",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-something-delicious-with-your-boc-visa-card/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-something-delicious-with-your-boc-visa-card/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 25,
+      "validDays": [
+        "thu"
+      ],
+      "cardNetworks": [
+        "visa"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-b2145ba2ef07",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Discover an Exciting World of Retail Therapy Through BOC Credit Card Offers",
+      "category": "other",
+      "description": "An exciting world of retail, leisure and lifestyle offers await BOC credit card customers",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-something-delicious-with-your-boc-visa-card/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-something-delicious-with-your-boc-visa-card/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "cardTiers": [
+        "world"
+      ],
+      "offerType": "other",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-cf8c333f2db3",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Tap into your next getaway with your BOC Visa Card",
+      "category": "travel",
+      "description": "Up to 20% off for BOC Visa Cardholders valid on Thursdays until 31st January 2027",
+      "merchant": "BOC Visa Card",
+      "validUntil": "2027-01-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-your-next-getaway-with-your-boc-visa-card/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-your-next-getaway-with-your-boc-visa-card/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 20,
+      "validDays": [
+        "thu"
+      ],
+      "cardNetworks": [
+        "visa"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
+    },
+    {
+      "id": "boc-91412d4e3446",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Discover Singapore with Visa: Exclusive June Privileges Awaits",
+      "category": "travel",
+      "description": "Up to 20% off for BOC Visa Cardholders on retail and leisure experiences in Singapore",
+      "merchant": "Visa",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/discover-singapore-with-visa-exclusive-june-privileges-awaits/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/discover-singapore-with-visa-exclusive-june-privileges-awaits/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "offerType": "discount",
+      "discountPct": 20,
+      "cardNetworks": [
+        "visa"
+      ],
+      "firstSeenAt": "2026-08-18T06:36:49.877Z"
+    },
+    {
+      "id": "boc-8af1d1dbfe6b",
+      "bankId": "boc",
+      "cardId": "boc-credit-cards",
+      "title": "Discover Taiwan's Finest with Visa",
+      "category": "travel",
+      "description": "Up to 10% discount for BOC Visa Cardholders on travel to Taiwan.",
+      "merchant": "Taiwan Tourism/Travel Partners",
+      "validUntil": "2026-12-31",
+      "termsLink": "https://www.boc.lk/personal-banking/card-offers/visa-offers/discover-taiwans-finest-with-visa/product/",
+      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/visa-offers/discover-taiwans-finest-with-visa/product/",
+      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
+      "status": "active",
+      "discountPct": 10,
+      "cardNetworks": [
+        "visa"
+      ],
+      "cardTypes": [
+        "credit"
+      ],
+      "imageUrl": "/offer-images/cdd890799716.webp",
+      "offerType": "discount",
+      "firstSeenAt": "2026-12-23T02:20:24.629Z"
     }
   ]
 }
