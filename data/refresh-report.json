@@ -1,18 +1,18 @@
 {
-  "runAt": "2026-12-23T02:47:56.885Z",
+  "runAt": "2026-12-23T02:51:13.440Z",
   "tokensUsed": {
-    "input": 0,
-    "output": 0
+    "input": 1181288,
+    "output": 64417
   },
   "banks": {
-    "ntb": {
-      "status": "fetch-failed",
+    "peoples-bank": {
+      "status": "updated",
       "sources": [
-        "https://www.nationstrust.com/promotions"
+        "https://www.peoplesbank.lk/special-offers/"
       ],
-      "message": "HTTP 403",
-      "extracted": 0,
-      "reused": 0
+      "offersWritten": 344,
+      "extracted": 492,
+      "reused": 72
     }
   }
 }
