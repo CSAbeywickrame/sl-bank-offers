@@ -1,18 +1,18 @@
 {
-  "runAt": "2026-12-23T02:20:24.629Z",
+  "runAt": "2026-12-23T02:47:56.885Z",
   "tokensUsed": {
-    "input": 134073,
-    "output": 11707
+    "input": 0,
+    "output": 0
   },
   "banks": {
-    "boc": {
-      "status": "updated",
+    "ntb": {
+      "status": "fetch-failed",
       "sources": [
-        "https://www.boc.lk/personal-banking/card-offers"
+        "https://www.nationstrust.com/promotions"
       ],
-      "offersWritten": 66,
-      "extracted": 52,
-      "reused": 12
+      "message": "HTTP 403",
+      "extracted": 0,
+      "reused": 0
     }
   }
 }
