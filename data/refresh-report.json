@@ -1,19 +1,17 @@
 {
-  "runAt": "2026-12-23T05:06:57.953Z",
+  "runAt": "2026-12-23T05:41:50.288Z",
   "tokensUsed": {
     "input": 0,
     "output": 0
   },
   "banks": {
-    "dfcc": {
+    "cargills-bank": {
       "status": "fetch-failed",
       "sources": [
-        "https://www.dfcc.lk/cards/card-offers",
-        "https://www.dfcc.lk/cards/credit-card-offers",
-        "https://www.dfcc.lk/cards/cards/mastercard-offers",
-        "https://www.dfcc.lk/cards/cards/visa-offers"
+        "https://www.cargillsbank.com/products/cargills-bank-cards-promotions/",
+        "https://www.cargillsbank.com/products/mastercard-promotions/"
       ],
-      "message": "fetch failed for all sources: https://www.dfcc.lk/cards/card-offers (HTTP 403); https://www.dfcc.lk/cards/credit-card-offers (HTTP 403); https://www.dfcc.lk/cards/cards/mastercard-offers (HTTP 403); https://www.dfcc.lk/cards/cards/visa-offers (HTTP 403)"
+      "message": "fetch failed for all sources: https://www.cargillsbank.com/products/cargills-bank-cards-promotions/ (HTTP 403); https://www.cargillsbank.com/products/mastercard-promotions/ (HTTP 403)"
     }
   }
 }
