@@ -1,8 +1,16 @@
 {
-  "runAt": "2026-12-25T03:03:36.235Z",
+  "runAt": "2026-12-25T03:35:52.278Z",
   "tokensUsed": {
-    "input": 0,
-    "output": 0
+    "input": 2320,
+    "output": 8
   },
-  "banks": {}
+  "banks": {
+    "pan-asia-bank": {
+      "status": "extract-failed",
+      "sources": [
+        "https://www.pabcbank.com/card-offers/"
+      ],
+      "message": "extraction returned no active offers"
+    }
+  }
 }
