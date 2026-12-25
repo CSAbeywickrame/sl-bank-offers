@@ -1,17 +1,18 @@
 {
-  "runAt": "2026-12-23T05:41:50.288Z",
+  "runAt": "2026-12-25T02:52:48.039Z",
   "tokensUsed": {
     "input": 0,
     "output": 0
   },
   "banks": {
-    "cargills-bank": {
+    "seylan": {
       "status": "fetch-failed",
       "sources": [
-        "https://www.cargillsbank.com/products/cargills-bank-cards-promotions/",
-        "https://www.cargillsbank.com/products/mastercard-promotions/"
+        "https://www.seylan.lk/promotions/cards?type[]=credit_card"
       ],
-      "message": "fetch failed for all sources: https://www.cargillsbank.com/products/cargills-bank-cards-promotions/ (HTTP 403); https://www.cargillsbank.com/products/mastercard-promotions/ (HTTP 403)"
+      "message": "no detail links matched selector a.new-promotion-btn",
+      "extracted": 0,
+      "reused": 0
     }
   }
 }

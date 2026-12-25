@@ -140,30 +140,6 @@
       "firstSeenAt": "2026-07-20T05:41:00.003Z"
     },
     {
-      "id": "commercial-bank-a6debc92ac7f",
-      "bankId": "commercial-bank",
-      "cardId": "commercial-bank-credit-cards",
-      "title": "Up to 50% discount for ComBank Visa Cards - Healthcare",
-      "category": "health",
-      "description": "Up to 50% discount on premium medical care abroad for ComBank Visa Credit and Debit Cardholders. Offer applies to healthcare services and is valid for Sri Lankan citizens and expatriates holding valid ComBank Cards. Full payment must be settled using ComBank Visa Credit or Debit Cards.",
-      "merchant": "Healthcare partners via Visa",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.combank.lk/rewards-promotion/healthcare/access-premium-medical-care-abroad-with-ease-with-combank-visa-cards/",
-      "sourceUrl": "https://www.combank.lk/rewards-promotion/healthcare/access-premium-medical-care-abroad-with-ease-with-combank-visa-cards/",
-      "lastReviewedAt": "2026-07-20T05:41:00.003Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 50,
-      "cardNetworks": [
-        "visa"
-      ],
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-07-20T05:41:00.003Z"
-    },
-    {
       "id": "commercial-bank-bc0fc76b9e2d",
       "bankId": "commercial-bank",
       "cardId": "commercial-bank-credit-cards",
@@ -614,27 +590,6 @@
         "credit",
         "debit"
       ],
-      "firstSeenAt": "2026-08-18T06:36:49.877Z"
-    },
-    {
-      "id": "commercial-bank-4a850a0a234c",
-      "bankId": "commercial-bank",
-      "cardId": "commercial-bank-credit-cards",
-      "title": "Visa Medical Care Abroad",
-      "category": "health",
-      "description": "Access premium medical care abroad with exclusive savings of up to 50% at participating hospitals in Singapore, Thailand & Malaysia when paying with ComBank Visa Card.",
-      "merchant": "Commercial Bank of Ceylon",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://bd.visa.com/en_bd/visa-offers-and-perks?category=52",
-      "sourceUrl": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Main%20Offers/2026/February/Visa-Medical-Offer.jpg",
-      "lastReviewedAt": "2026-08-18T06:36:49.877Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 50,
-      "cardNetworks": [
-        "visa"
-      ],
-      "eligibilityNote": "when paying with ComBank Visa Card",
       "firstSeenAt": "2026-08-18T06:36:49.877Z"
     },
     {
@@ -5311,174 +5266,6 @@
       "firstSeenAt": "2026-08-17T02:59:43.961Z"
     },
     {
-      "id": "dfcc-c081e667c9ab",
-      "bankId": "dfcc",
-      "cardId": "dfcc-credit-cards",
-      "title": "30% Savings on fertility and IVF procedure packages at Sincere Healthcare Group - Singapore",
-      "category": "health",
-      "description": "30% Savings on comprehensive couple fertility plus genetic screening & IVF procedure packages at Sincere Healthcare Group - Singapore.",
-      "merchant": "Sincere Healthcare Group",
-      "validFrom": "2025-12-25",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "sourceUrl": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 30,
-      "cardNetworks": [
-        "visa"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
-      "id": "dfcc-a82687275aa1",
-      "bankId": "dfcc",
-      "cardId": "dfcc-credit-cards",
-      "title": "10% Savings on radiation therapy and health screening at Icon Cancer Centre and Icon Health Screening",
-      "category": "health",
-      "description": "10% Savings on radiation therapy, medication and health screening packages at Icon Cancer Centre and Icon Health Screening.",
-      "merchant": "Icon Cancer Centre and Icon Health Screening",
-      "validFrom": "2025-12-25",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "sourceUrl": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 10,
-      "cardNetworks": [
-        "visa"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
-      "id": "dfcc-8381ed78cd8f",
-      "bankId": "dfcc",
-      "cardId": "dfcc-credit-cards",
-      "title": "Up to 20% Savings at Crawfurd Hospital - Singapore",
-      "category": "health",
-      "description": "Up to 20% Savings at Crawfurd Hospital - Singapore.",
-      "merchant": "Crawfurd Hospital",
-      "validFrom": "2025-12-25",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "sourceUrl": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "cardNetworks": [
-        "visa"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
-      "id": "dfcc-4f37302555a4",
-      "bankId": "dfcc",
-      "cardId": "dfcc-credit-cards",
-      "title": "10% Savings on inpatient room rates and screening packages at Tawakkal Specialist Hospital",
-      "category": "health",
-      "description": "10% Savings on inpatient room rates and board, Basic Screening packages, General Screening packages and Heart Screening packages at Tawakkal Specialist Hospital.",
-      "merchant": "Tawakkal Specialist Hospital",
-      "validFrom": "2025-12-25",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "sourceUrl": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 10,
-      "cardNetworks": [
-        "visa"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
-      "id": "dfcc-df29c512b57a",
-      "bankId": "dfcc",
-      "cardId": "dfcc-credit-cards",
-      "title": "Up to 50% Savings on services at Damansara Specialist Hospital",
-      "category": "health",
-      "description": "10% Savings on in-patient room rates and board, 50% on embryo freezing, and Visa cardholders can receive 2-for-1 on cardio screening packages at Damansara Specialist Hospital.",
-      "merchant": "Damansara Specialist Hospital",
-      "validFrom": "2025-12-25",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "sourceUrl": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 50,
-      "cardNetworks": [
-        "visa"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
-      "id": "dfcc-0ef3e98f86e7",
-      "bankId": "dfcc",
-      "cardId": "dfcc-credit-cards",
-      "title": "Up to 50% Savings on medication, wardroom fees and screening packages at Chularat 3 International Hospital",
-      "category": "health",
-      "description": "Save 5% on medication and wardroom fees, plus over 50% on Platinum check-up packages and spine MRI screenings at Chularat 3 International Hospital.",
-      "merchant": "Chularat 3 International Hospital",
-      "validFrom": "2025-12-25",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "sourceUrl": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 50,
-      "cardNetworks": [
-        "visa"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
-      "id": "dfcc-9e9fd79d2d73",
-      "bankId": "dfcc",
-      "cardId": "dfcc-credit-cards",
-      "title": "10% Savings on health screening packages at Prince Court Medical Centre",
-      "category": "health",
-      "description": "10% Savings on all health screening packages, an all-inclusive Gastroscopy & Colonoscopy screening package, total knee replacement packages and other health benefits Prince Court Medical Centre.",
-      "merchant": "Prince Court Medical Centre",
-      "validFrom": "2025-12-25",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "sourceUrl": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 10,
-      "cardNetworks": [
-        "visa"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
       "id": "dfcc-56b1b71cdf39",
       "bankId": "dfcc",
       "cardId": "dfcc-credit-cards",
@@ -6420,28 +6207,6 @@
         "credit"
       ],
       "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
-      "id": "dfcc-7116ce7dcd0c",
-      "bankId": "dfcc",
-      "cardId": "dfcc-credit-cards",
-      "title": "Complimentary dedicated ride from property to Elephant Nature Park and 15% discount at the BAR",
-      "category": "hotels",
-      "description": "Complimentary dedicated to & fro ride from property to Elephant Nature Park. 15% discount at the BAR, valid on all room types.",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "sourceUrl": "https://www.dfcc.lk/cards/cards/visa-offers",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "other",
-      "cardNetworks": [
-        "visa"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "discountPct": 15,
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
     {
       "id": "dfcc-30be3638cdb6",
@@ -7809,40 +7574,6 @@
       "firstSeenAt": "2026-10-05T08:28:36.287Z"
     },
     {
-      "id": "seylan-e9a584e2546e",
-      "bankId": "seylan",
-      "cardId": "seylan-credit-cards",
-      "title": "Softlogic Brands Up to 30% Off",
-      "category": "fashion",
-      "description": "Up to 30% off at Softlogic Brands (ODEL, Cotton Collection, Levi's, Tommy Hilfiger, Calvin Klein, Armani Exchange, Mango, Charles & Keith, Adidas, Arrow, Samsonite, Giordano, US Polo) for Seylan Credit Cards. 30% off for Visa Infinite, Visa Signature & World Mastercard; 25% off for Visa Platinum, Gold & Mastercard Titanium; 10% off for Debit Cards. Valid online via odel.lk with maximum transaction limit of Rs.50,000. One transaction per card during promotion period.",
-      "merchant": "Softlogic Brands (ODEL)",
-      "validFrom": "2026-12-22",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.seylan.lk/softlogic-brands-special-promo-1/",
-      "sourceUrl": "https://www.seylan.lk/softlogic-brands-special-promo-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 30,
-      "maxDiscountAmount": 50000,
-      "cardNetworks": [
-        "visa",
-        "mastercard"
-      ],
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "cardTiers": [
-        "gold",
-        "platinum",
-        "signature",
-        "infinite",
-        "world"
-      ],
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
       "id": "seylan-97cccfbdfd15",
       "bankId": "seylan",
       "cardId": "seylan-credit-cards",
@@ -8747,27 +8478,6 @@
         "credit",
         "debit"
       ],
-      "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "seylan-a0f7791a579e",
-      "bankId": "seylan",
-      "cardId": "seylan-credit-cards",
-      "title": "CIB (WIJAYA GROUP OF COMPANIES) - 10% off for Debit Cards",
-      "category": "fashion",
-      "description": "10% off on total bill for Debit Cards at Wijaya Group of Companies locations on 16th & 24th December 2026. Valid for one transaction per card.",
-      "merchant": "Wijaya Group Pvt Ltd, CIB Curtains Pvt Ltd, Wijaya Sari mandhiraya, House of Tailors Pvt Ltd, AriElle Pvt Ltd",
-      "validFrom": "2026-12-16",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.seylan.lk/cib-wijaya-group-of-companies-1/",
-      "sourceUrl": "https://www.seylan.lk/cib-wijaya-group-of-companies-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "discountPct": 10,
-      "cardTypes": [
-        "debit"
-      ],
-      "offerType": "discount",
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
     {
@@ -15863,25 +15573,6 @@
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
     },
     {
-      "id": "seylan-a26fab0761ff",
-      "bankId": "seylan",
-      "cardId": "seylan-credit-cards",
-      "title": "STREET 82 - 15% Off with your Seylan Cards",
-      "category": "fashion",
-      "description": "15% discount on clothing at STREET 82 Flagship store (Havelock City Mall) and Wellawatte, valid on both online and offline channels.",
-      "merchant": "STREET 82",
-      "validFrom": "2026-12-01",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.seylan.lk/street-82-1/",
-      "sourceUrl": "https://www.seylan.lk/street-82-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 15,
-      "eligibilityNote": "Valid with Seylan Cards",
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
-    },
-    {
       "id": "seylan-821c37c1e0a2",
       "bankId": "seylan",
       "cardId": "seylan-credit-cards",
@@ -16174,34 +15865,6 @@
         "credit"
       ],
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "seylan-01e7bb17f353",
-      "bankId": "seylan",
-      "cardId": "seylan-credit-cards",
-      "title": "MONTRIANNA 10% OFF FOR SEYLAN CREDIT & DEBIT CARDS",
-      "category": "fashion",
-      "description": "10% off at Montrianna on selected dates in November and December 2026",
-      "merchant": "MONTRIANNA",
-      "validFrom": "2026-11-22",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.seylan.lk/montrianna-1/",
-      "sourceUrl": "https://www.seylan.lk/montrianna-1/",
-      "lastReviewedAt": "2026-11-09T09:15:11.780Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 10,
-      "validDays": [
-        "wed",
-        "thu",
-        "sat",
-        "sun"
-      ],
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "firstSeenAt": "2026-10-05T08:28:36.287Z"
     },
     {
       "id": "seylan-37219e5c9a51",
@@ -26696,31 +26359,6 @@
       "firstSeenAt": "2026-12-21T08:29:05.684Z"
     },
     {
-      "id": "ndb-697f3298b12e",
-      "bankId": "ndb",
-      "cardId": "ndb-credit-cards",
-      "title": "25 Months 0% Installment Plan",
-      "category": "other",
-      "description": "25 months 0% installment plan via special IPP promotions.",
-      "merchant": "Special IPP Promotions",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.ndbbank.com/cards/card-offers",
-      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "offerType": "installment",
-      "installmentMonths": 25,
-      "validDays": [
-        "thu"
-      ],
-      "cardTiers": [
-        "platinum",
-        "signature",
-        "infinite"
-      ],
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
       "id": "ndb-e5b5aa45df0f",
       "bankId": "ndb",
       "cardId": "ndb-credit-cards",
@@ -26740,49 +26378,6 @@
       ],
       "offerType": "discount",
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "ndb-379043292b83",
-      "bankId": "ndb",
-      "cardId": "ndb-credit-cards",
-      "title": "15% Savings on Total Bill",
-      "category": "fashion",
-      "description": "15% savings on total bill at House Of Fashions on specific dates.",
-      "merchant": "House Of Fashions",
-      "validFrom": "2026-12-06",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.ndbbank.com/cards/card-offers",
-      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 15,
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "ndb-3137dd70fae7",
-      "bankId": "ndb",
-      "cardId": "ndb-credit-cards",
-      "title": "20% Savings on Credit & 10% on Debit Cards",
-      "category": "fashion",
-      "description": "20% savings on credit cards and 10% savings on debit cards at Gali's Lingerie on specific dates.",
-      "merchant": "Gali's Lingerie",
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.ndbbank.com/cards/card-offers",
-      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
     },
     {
       "id": "ndb-2567a4953c91",
@@ -26928,28 +26523,6 @@
       "discountPct": 15,
       "cardTypes": [
         "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "ndb-4a9ae7d00209",
-      "bankId": "ndb",
-      "cardId": "ndb-credit-cards",
-      "title": "15% Savings on Credit & 10% on Debit Cards",
-      "category": "fashion",
-      "description": "15% savings on credit cards and 10% savings on debit cards at eXIBiT at One Galle Face Mall on specific dates.",
-      "merchant": "eXIBiT at One Galle Face Mall",
-      "validFrom": "2026-12-10",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.ndbbank.com/cards/card-offers",
-      "sourceUrl": "https://www.ndbbank.com/cards/card-offers",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 15,
-      "cardTypes": [
-        "credit",
-        "debit"
       ],
       "offerType": "discount",
       "firstSeenAt": "2026-12-21T08:29:05.684Z"
@@ -27401,192 +26974,6 @@
       "cardTypes": [
         "credit"
       ],
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-a7e4d0abdc42",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "EKKO",
-      "category": "fashion",
-      "description": "30% discount at EKKO",
-      "merchant": "EKKO",
-      "validFrom": "2026-11-14",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 30,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-7968a01a7fb0",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "House of Fashions",
-      "category": "fashion",
-      "description": "25% discount at House of Fashions",
-      "merchant": "House of Fashions",
-      "validFrom": "2026-12-12",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 25,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-81d85e0e4b3a",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "DSI Premier",
-      "category": "fashion",
-      "description": "25% discount at DSI Premier",
-      "merchant": "DSI Premier",
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 25,
-      "validDays": [
-        "tue",
-        "wed"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-f72084acd02c",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "Asics",
-      "category": "fashion",
-      "description": "25% discount at Asics",
-      "merchant": "Asics",
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 25,
-      "validDays": [
-        "tue",
-        "wed"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-8633f20e8bbc",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "www.dsifootcandy.lk",
-      "category": "online",
-      "description": "25% discount at www.dsifootcandy.lk",
-      "merchant": "DSI Foot Candy",
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 25,
-      "validDays": [
-        "tue",
-        "wed"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-34f9df891287",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "PUMA",
-      "category": "fashion",
-      "description": "25% discount at PUMA",
-      "merchant": "PUMA",
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 25,
-      "validDays": [
-        "tue",
-        "wed"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-0341c4c9cc02",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "AVI",
-      "category": "fashion",
-      "description": "25% discount at AVI",
-      "merchant": "AVI",
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 25,
-      "validDays": [
-        "tue",
-        "wed"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-4e5749c86b13",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "DSI Showrooms",
-      "category": "fashion",
-      "description": "15% discount at DSI Showrooms",
-      "merchant": "DSI Showrooms",
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 15,
-      "validDays": [
-        "tue",
-        "wed"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "union-bank-3091a6f19bc7",
-      "bankId": "union-bank",
-      "cardId": "union-bank-credit-cards",
-      "title": "MINTPAY",
-      "category": "online",
-      "description": "Additional 10% discount at MINTPAY",
-      "merchant": "MINTPAY",
-      "validFrom": "2026-12-12",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.unionb.com/credit-cards-offers/",
-      "sourceUrl": "https://www.unionb.com/credit-cards-offers/",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "discountPct": 10,
-      "offerType": "discount",
       "firstSeenAt": "2026-12-21T08:29:05.684Z"
     },
     {
@@ -33176,29 +32563,6 @@
       "status": "active",
       "imageUrl": "/offer-images/e89d39c1ee3e.webp",
       "discountPct": 7.5,
-      "installmentMonths": 12,
-      "offerType": "installment",
-      "firstSeenAt": "2026-09-21T07:41:38.845Z"
-    },
-    {
-      "id": "hnb-4097",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "Up to 25% off on selected jewellery items + Up to 12 months 0% installments at New Nadiyaa Jewellery Mart",
-      "category": "fashion",
-      "description": "Up to 25% off on selected jewellery items + Up to 12 months 0% installments at New Nadiyaa Jewellery Mart",
-      "merchant": "New Nadiyaa Jewellery",
-      "validFrom": "2026-12-10",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4097",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4097",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/744b362b405d.webp",
-      "discountPct": 25,
       "installmentMonths": 12,
       "offerType": "installment",
       "firstSeenAt": "2026-09-21T07:41:38.845Z"
@@ -38831,49 +38195,6 @@
       "firstSeenAt": "2026-09-21T07:41:38.845Z"
     },
     {
-      "id": "hnb-4135",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "Up to 50% off on selected curtain & furniture fabrics + Up to 06 months installments at Dilshan Drapers",
-      "category": "home",
-      "description": "Up to 50% off on selected curtain & furniture fabrics + Up to 06 months installments at Dilshan Drapers",
-      "merchant": "Dilshan Drapers",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4135",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4135",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/e78680ed9fc0.webp",
-      "discountPct": 50,
-      "installmentMonths": 6,
-      "offerType": "installment",
-      "firstSeenAt": "2026-09-21T07:41:38.845Z"
-    },
-    {
-      "id": "hnb-4136",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "Up to 50% off on selected blinds, curtain & furniture fabrics at Dilshan Drapers",
-      "category": "home",
-      "description": "Up to 50% off on selected blinds, curtain & furniture fabrics at Dilshan Drapers",
-      "merchant": "Dilshan Drapers",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4136",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4136",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/e78680ed9fc0.webp",
-      "discountPct": 50,
-      "offerType": "discount",
-      "firstSeenAt": "2026-09-21T07:41:38.845Z"
-    },
-    {
       "id": "hnb-4137",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -43083,27 +42404,6 @@
       "firstSeenAt": "2026-12-21T08:29:05.684Z"
     },
     {
-      "id": "hnb-2431",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "50% off on total bill above LKR 4,000 @ Taco Bell",
-      "category": "other",
-      "description": "50% off on total bill above LKR 4,000 @ Taco Bell",
-      "merchant": "Taco Bell",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/2431",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/2431",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/a59e7c4b0111.webp",
-      "discountPct": 50,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
       "id": "hnb-4908",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -44469,29 +43769,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4730",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "22.5% off on selected items at Luminex Bookshop",
-      "category": "leisure",
-      "description": "22.5% off on selected items at Luminex Bookshop",
-      "merchant": "Luminex Bookshop",
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4730",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4730",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/d464daa7e94c.webp",
-      "discountPct": 22.5,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4844",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -45341,28 +44618,6 @@
       "status": "active",
       "imageUrl": "/offer-images/bf7e980aca0b.webp",
       "discountPct": 40,
-      "offerType": "discount",
-      "firstSeenAt": "2026-10-19T07:23:18.912Z"
-    },
-    {
-      "id": "hnb-4293",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off on BB, HB & FB basis at Suriya Resort Waikkal",
-      "category": "hotels",
-      "description": "20% off on BB, HB & FB basis at Suriya Resort Waikkal",
-      "merchant": "Suriya Resort Waikkal",
-      "validFrom": "2026-11-01",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4293",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4293",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/6071163d3b79.webp",
-      "discountPct": 20,
       "offerType": "discount",
       "firstSeenAt": "2026-10-19T07:23:18.912Z"
     },
@@ -47441,29 +46696,6 @@
       "imageUrl": "/offer-images/01a018b35da7.webp",
       "installmentMonths": 6,
       "offerType": "installment",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4515",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at www.vantage.lk",
-      "category": "other",
-      "description": "20% off at www.vantage.lk",
-      "merchant": "Vantage",
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4515",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4515",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/1a513f8d5c4c.webp",
-      "discountPct": 20,
-      "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
@@ -51767,69 +50999,6 @@
       "firstSeenAt": "2026-11-02T08:56:46.996Z"
     },
     {
-      "id": "hnb-4649",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "30% off at La.Perfumerie",
-      "category": "other",
-      "description": "30% off at La.Perfumerie",
-      "merchant": "la perfumerie lk",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4649",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4649",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/be709321fbc2.webp",
-      "discountPct": 30,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4650",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "20% off at La.Perfumerie",
-      "category": "other",
-      "description": "20% off at La.Perfumerie",
-      "merchant": "la perfumerie lk",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4650",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4650",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/be709321fbc2.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4482",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "25% off at Thilakma",
-      "category": "other",
-      "description": "25% off at Thilakma",
-      "merchant": "Thilakma",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4482",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4482",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/f03970246aae.webp",
-      "discountPct": 25,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4483",
       "bankId": "hnb",
       "cardId": "hnb-debit-cards",
@@ -51846,70 +51015,6 @@
       "lastReviewedAt": "2026-12-21T08:29:05.684Z",
       "status": "active",
       "imageUrl": "/offer-images/f03970246aae.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4605",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "Up to 25% at Wybe Fashion",
-      "category": "fashion",
-      "description": "Up to 25% at Wybe Fashion",
-      "merchant": "Wybe Fashion",
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4605",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4605",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/0257e7b7c79d.webp",
-      "discountPct": 25,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4536",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "15% off at Saloma Garment",
-      "category": "fashion",
-      "description": "15% off at Saloma Garment",
-      "merchant": "saloma",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4536",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4536",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/ebb846d43059.webp",
-      "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4537",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Saloma Garment",
-      "category": "fashion",
-      "description": "10% off at Saloma Garment",
-      "merchant": "saloma",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4537",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4537",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/ebb846d43059.webp",
       "discountPct": 10,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
@@ -51999,111 +51104,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4876",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "25% off at Super Fashion",
-      "category": "fashion",
-      "description": "25% off at Super Fashion",
-      "merchant": "Super Fashion",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4876",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4876",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/5da32f56f22e.webp",
-      "discountPct": 25,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4877",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Super Fashion",
-      "category": "fashion",
-      "description": "10% off at Super Fashion",
-      "merchant": "Super Fashion",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4877",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4877",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/5da32f56f22e.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4868",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "25% off at New Manel Fashion",
-      "category": "fashion",
-      "description": "25% off at New Manel Fashion",
-      "merchant": "New Manel Fashion",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4868",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4868",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/7e73ab5557ab.webp",
-      "discountPct": 25,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4869",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at New Manel Fashion",
-      "category": "fashion",
-      "description": "10% off at New Manel Fashion",
-      "merchant": "New Manel Fashion",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4869",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4869",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/7e73ab5557ab.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4870",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Kadapatha",
-      "category": "other",
-      "description": "20% off at Kadapatha",
-      "merchant": "Kadapatha Clothing",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4870",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4870",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/8d7903368593.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4878",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -52142,69 +51142,6 @@
       "status": "active",
       "imageUrl": "/offer-images/78bbd7612dce.webp",
       "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4871",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "15% off at Hameedia | Envoy Mansion | Signature | H - Sports",
-      "category": "leisure",
-      "description": "15% off at Hameedia | Envoy Mansion | Signature | H - Sports",
-      "merchant": "Hameedia",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4871",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4871",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/c86fb96314a5.webp",
-      "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4880",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Sriyani Dress Point",
-      "category": "other",
-      "description": "20% off at Sriyani Dress Point",
-      "merchant": "Sriyani Dress Point",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4880",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4880",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/32bd75e74f6a.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4881",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "25% off at Avirate",
-      "category": "other",
-      "description": "25% off at Avirate",
-      "merchant": "Avirate",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4881",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4881",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/7bbb5a44b4cc.webp",
-      "discountPct": 25,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
@@ -52249,50 +51186,6 @@
       "discountPct": 10,
       "offerType": "discount",
       "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "hnb-4495",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "Up to 20% off at Selyn",
-      "category": "other",
-      "description": "Up to 20% off at Selyn",
-      "merchant": "Selyn",
-      "validFrom": "2026-12-17",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4495",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4495",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/8fc5bed5f516.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4504",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "Up to 20% off at Selyn",
-      "category": "other",
-      "description": "Up to 20% off at Selyn",
-      "merchant": "Selyn",
-      "validFrom": "2026-12-09",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4504",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4504",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/8fc5bed5f516.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
       "id": "hnb-4757",
@@ -52871,28 +51764,6 @@
       "status": "active",
       "imageUrl": "/offer-images/c73394cd5ee7.webp",
       "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4443",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "15% off at Kreation",
-      "category": "other",
-      "description": "15% off at Kreation",
-      "merchant": "Kreation",
-      "validFrom": "2026-12-20",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4443",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4443",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/b9a036d14ce4.webp",
-      "discountPct": 15,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
@@ -53869,48 +52740,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4866",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "20% off at Lida Fashion",
-      "category": "fashion",
-      "description": "20% off at Lida Fashion",
-      "merchant": "Lida Fashion",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4866",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4866",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/3c1f0054a64e.webp",
-      "discountPct": 20,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4867",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Lida Fashion",
-      "category": "fashion",
-      "description": "10% off at Lida Fashion",
-      "merchant": "Lida Fashion",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4867",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4867",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/3c1f0054a64e.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
       "id": "hnb-4872",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -53948,48 +52777,6 @@
       "lastReviewedAt": "2026-12-21T08:29:05.684Z",
       "status": "active",
       "imageUrl": "/offer-images/12b8c2153cfd.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4874",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "30% off at Ceylon City Mart",
-      "category": "other",
-      "description": "30% off at Ceylon City Mart",
-      "merchant": "Ceylon City Mart Fashion",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4874",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4874",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/2ea811a58208.webp",
-      "discountPct": 30,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4875",
-      "bankId": "hnb",
-      "cardId": "hnb-debit-cards",
-      "title": "10% off at Ceylon City Mart",
-      "category": "other",
-      "description": "10% off at Ceylon City Mart",
-      "merchant": "Ceylon City Mart Fashion",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4875",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4875",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/2ea811a58208.webp",
       "discountPct": 10,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
@@ -54205,50 +52992,6 @@
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
     {
-      "id": "hnb-4922",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "10% off on selected items at Prasad Fashion Square",
-      "category": "fashion",
-      "description": "10% off on selected items at Prasad Fashion Square",
-      "merchant": "Prasad Fashion Square",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4922",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4922",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/23748d9d70fc.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
-      "id": "hnb-4923",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "10% off on selected items at Prasad Textile",
-      "category": "fashion",
-      "description": "10% off on selected items at Prasad Textile",
-      "merchant": "Prasad Textiles",
-      "validUntil": "2026-12-23",
-      "cardTypes": [
-        "credit",
-        "debit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4923",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4923",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/61e457655437.webp",
-      "discountPct": 10,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-21T08:29:05.684Z"
-    },
-    {
       "id": "hnb-4841",
       "bankId": "hnb",
       "cardId": "hnb-credit-cards",
@@ -54309,27 +53052,6 @@
       "status": "active",
       "imageUrl": "/offer-images/11157977fe51.webp",
       "discountPct": 15,
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-16T12:50:35.561Z"
-    },
-    {
-      "id": "hnb-4917",
-      "bankId": "hnb",
-      "cardId": "hnb-credit-cards",
-      "title": "Club Elite Offer - 20% off at Ministry of Crab - Colombo",
-      "category": "other",
-      "description": "Club Elite Offer - 20% off at Ministry of Crab - Colombo",
-      "merchant": "Ministry of Crab",
-      "validUntil": "2026-12-24",
-      "cardTypes": [
-        "credit"
-      ],
-      "termsLink": "https://www.hnb.lk/card-promotion/search/4917",
-      "sourceUrl": "https://www.hnb.lk/card-promotion/search/4917",
-      "lastReviewedAt": "2026-12-21T08:29:05.684Z",
-      "status": "active",
-      "imageUrl": "/offer-images/0cdf76458fa6.webp",
-      "discountPct": 20,
       "offerType": "discount",
       "firstSeenAt": "2026-12-16T12:50:35.561Z"
     },
@@ -54820,32 +53542,6 @@
       "discountPct": 25,
       "minSpend": 5000,
       "maxDiscountAmount": 1250,
-      "validDays": [
-        "thu"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "imageUrl": "/offer-images/cdd890799716.webp",
-      "firstSeenAt": "2026-12-23T02:20:24.629Z"
-    },
-    {
-      "id": "boc-3c7d1e10468b",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "20% OFF on Selected Dairy Products at SPAR Supermarket",
-      "category": "supermarket",
-      "description": "20% off on Selected Dairy Products for BOC Credit Cardholders including chilled butters & margarines, chilled cheese, chilled milk & cream, chilled pates & dips, chilled yoghurt, and frozen dessert (ice cream). Valid on Thursdays. Minimum bill Rs. 5,000. Maximum 3 kg/units per bill. One transaction per card per day.",
-      "merchant": "SPAR Supermarket",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/supermarkets/spar-supermarket/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/supermarkets/spar-supermarket/product/",
-      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "minSpend": 5000,
-      "maxDiscountAmount": 2000,
       "validDays": [
         "thu"
       ],
@@ -55479,28 +54175,6 @@
         "credit"
       ],
       "eligibilityNote": "Valid on eligible transaction amounts between Rs. 20,000/- to Rs. 49,999/-",
-      "imageUrl": "/offer-images/cdd890799716.webp",
-      "firstSeenAt": "2026-12-23T02:20:24.629Z"
-    },
-    {
-      "id": "boc-b5763e09e061",
-      "bankId": "boc",
-      "cardId": "boc-credit-cards",
-      "title": "Ministry of Crab - 20% OFF",
-      "category": "dining",
-      "description": "20% off on food for BOC Mastercard cardholders from 14th to 24th December 2026",
-      "merchant": "Ministry of Crab",
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/ministry-of-crab/product/",
-      "sourceUrl": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/ministry-of-crab/product/",
-      "lastReviewedAt": "2026-12-23T02:20:24.629Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "cardNetworks": [
-        "mastercard"
-      ],
       "imageUrl": "/offer-images/cdd890799716.webp",
       "firstSeenAt": "2026-12-23T02:20:24.629Z"
     },
@@ -57165,28 +55839,6 @@
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
-      "id": "peoples-bank-acb43ec435bb",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Amante - 30% off",
-      "category": "fashion",
-      "description": "30% discount at Amante with a maximum bill value of Rs. 50,000.",
-      "merchant": "Amante",
-      "validFrom": "2026-12-22",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/amante-30-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/amante-30-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 30,
-      "maxDiscountAmount": 15000,
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
       "id": "peoples-bank-4a3e1982b35e",
       "bankId": "peoples-bank",
       "cardId": "peoples-bank-credit-cards",
@@ -57268,54 +55920,6 @@
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
-      "id": "peoples-bank-b040a4954e74",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Ceylon City Mart - 30% off - Credit",
-      "category": "supermarket",
-      "description": "30% discount at Ceylon City Mart on credit card purchases, excluding selected items. Maximum bill value LKR 50,000.",
-      "merchant": "Ceylon City Mart",
-      "validFrom": "2026-12-19",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/ceylon-city-mart-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/ceylon-city-mart-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 30,
-      "maxDiscountAmount": 15000,
-      "validDays": [
-        "mon",
-        "tue",
-        "fri",
-        "sat"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-7c708db2b0e8",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Chenara Dodge - 30% off",
-      "category": "fashion",
-      "description": "30% discount on selected items at Chenara Dodge, up to a maximum bill value of Rs. 50,000.",
-      "merchant": "Chenara Dodge",
-      "validFrom": "2026-12-22",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/chenara-dodge-20-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/chenara-dodge-20-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 30,
-      "maxDiscountAmount": 50000,
-      "eligibilityNote": "Excluding selected items",
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
       "id": "peoples-bank-5b3337936a54",
       "bankId": "peoples-bank",
       "cardId": "peoples-bank-credit-cards",
@@ -57345,120 +55949,6 @@
         "corporate"
       ],
       "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-994a9369022a",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Avi - 25% off",
-      "category": "fashion",
-      "description": "Get 25% discount on purchases at Avi with a maximum bill value of Rs. 50,000.",
-      "merchant": "Avi",
-      "validFrom": "2026-11-29",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/avi-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/avi-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 25,
-      "maxDiscountAmount": 12500,
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-aad285a1e9f1",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "U.S. Polo Assn. - 25% off",
-      "category": "fashion",
-      "description": "25% discount at U.S. Polo Assn. with People's Bank credit card. Maximum bill value Rs. 50,000.",
-      "merchant": "U.S. Polo Assn.",
-      "validFrom": "2026-11-29",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/u-s-polo-assn-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/u-s-polo-assn-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 12500,
-      "validDays": [
-        "fri",
-        "sat",
-        "sun"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-2561a4887eaf",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Spring & Summer - 25% off",
-      "category": "fashion",
-      "description": "25% off at all Spring & Summer outlets and online",
-      "merchant": "Spring & Summer",
-      "validFrom": "2026-12-05",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/spring-summer-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/spring-summer-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 50000,
-      "validDays": [
-        "mon",
-        "wed",
-        "thu",
-        "sun"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-477d2af314d3",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Fashion Bug - 25% off",
-      "category": "fashion",
-      "description": "25% off at Fashion Bug, excluding selected items. Maximum bill value Rs. 50,000.",
-      "merchant": "Fashion Bug",
-      "validFrom": "2026-12-10",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/fashion-bug-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/fashion-bug-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 12500,
-      "validDays": [
-        "wed",
-        "thu",
-        "sun"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "cardTiers": [
-        "classic",
-        "gold",
-        "platinum",
-        "signature",
-        "infinite",
-        "world",
-        "premium",
-        "corporate"
-      ],
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
@@ -57573,54 +56063,6 @@
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
-      "id": "peoples-bank-75aea016d019",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Thilakma Fashion - 25% off",
-      "category": "fashion",
-      "description": "Get 25% off at Thilakma Fashion with credit card. Maximum bill value Rs. 50,000.",
-      "merchant": "Thilakma Fashion",
-      "validFrom": "2026-12-18",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/thilakma-fashion-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/thilakma-fashion-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 12500,
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-1c74db38073a",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Bella & Bella Boutique - 25% Off",
-      "category": "fashion",
-      "description": "25% discount at Bella & Bella Boutique on credit card purchases up to a maximum bill value of Rs. 50,000.",
-      "merchant": "Bella & Bella Boutique",
-      "validFrom": "2026-12-19",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/bella-bella-boutique-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/bella-bella-boutique-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 12500,
-      "validDays": [
-        "wed",
-        "fri"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
       "id": "peoples-bank-7d19bd01a602",
       "bankId": "peoples-bank",
       "cardId": "peoples-bank-credit-cards",
@@ -57728,36 +56170,6 @@
       ],
       "cardTypes": [
         "credit"
-      ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-9389cf3d8b10",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Marco Polo - 25% Off",
-      "category": "fashion",
-      "description": "Get 25% off at Marco Polo OGF outlet and Colpetty outlet on selected items. Maximum bill value Rs. 50,000.",
-      "merchant": "Marco Polo",
-      "validFrom": "2026-12-10",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/marco-polo-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/marco-polo-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 12500,
-      "validDays": [
-        "wed",
-        "thu",
-        "sat"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "cardTiers": [
-        "classic"
       ],
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
@@ -58011,56 +56423,6 @@
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
-      "id": "peoples-bank-7cf37edb5d5b",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "AMA Dresspoint - 20% off",
-      "category": "fashion",
-      "description": "Get 20% discount on purchases at AMA Dresspoint. Maximum bill value Rs. 50,000.",
-      "merchant": "AMA Dresspoint",
-      "validFrom": "2026-12-19",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/ama-dresspoint-20-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/ama-dresspoint-20-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 20,
-      "maxDiscountAmount": 10000,
-      "validDays": [
-        "mon",
-        "tue",
-        "fri",
-        "sat"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-1d44e948120b",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Gayan Inlook - 20% off",
-      "category": "fashion",
-      "description": "Get 20% discount at Gayan Inlook on credit card purchases up to a maximum bill value of Rs. 50,000.",
-      "merchant": "Gayan Inlook",
-      "validFrom": "2026-12-23",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/gayan-inlook-20-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/gayan-inlook-20-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 20,
-      "maxDiscountAmount": 10000,
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
       "id": "peoples-bank-69c0e0b81d0d",
       "bankId": "peoples-bank",
       "cardId": "peoples-bank-credit-cards",
@@ -58102,28 +56464,6 @@
       "cardTypes": [
         "credit"
       ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-ed0ff004d0ce",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Linsa Fashion - 20% off",
-      "category": "fashion",
-      "description": "20% discount at Linsa Fashion with a maximum bill value of Rs. 50,000",
-      "merchant": "Linsa Fashion",
-      "validFrom": "2026-12-19",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/linsa-fashion-20-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/linsa-fashion-20-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 20,
-      "maxDiscountAmount": 50000,
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
@@ -58854,26 +57194,6 @@
       "firstSeenAt": "2026-08-17T02:59:43.961Z"
     },
     {
-      "id": "peoples-bank-520a84c278b8",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Suriya Resorts - Waikkal - 20% Off",
-      "category": "hotels",
-      "description": "20% discount on stays at Suriya Resorts, Waikkal for credit cardholders.",
-      "merchant": "Suriya Resorts - Waikkal",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/suriya-resorts-waikkal-15-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/suriya-resorts-waikkal-15-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
       "id": "peoples-bank-26bc31a3f01a",
       "bankId": "peoples-bank",
       "cardId": "peoples-bank-credit-cards",
@@ -59542,25 +57862,6 @@
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
-      "id": "peoples-bank-d7901ffe9aec",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "30% off at www.chenaradodge.lk",
-      "category": "fashion",
-      "description": "30% off on selected items with a maximum bill value of LKR 50,000",
-      "merchant": "www.chenaradodge.lk",
-      "validFrom": "2026-12-22",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/www-chenaradodge-lk-20-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/www-chenaradodge-lk-20-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 30,
-      "maxDiscountAmount": 50000,
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
       "id": "peoples-bank-89074ffd7be7",
       "bankId": "peoples-bank",
       "cardId": "peoples-bank-credit-cards",
@@ -59585,74 +57886,6 @@
         "credit"
       ],
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "peoples-bank-94cd8e4dc5cf",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "DSI Foot Candy - 25% Off",
-      "category": "fashion",
-      "description": "25% off on purchases at DSI Foot Candy online store.",
-      "merchant": "DSI Foot Candy",
-      "validFrom": "2026-11-29",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/www-dsifootcandy-lk-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/www-dsifootcandy-lk-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "eligibilityNote": "Credit card",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-5460d571df66",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "25% off at www.fashionbug.lk",
-      "category": "fashion",
-      "description": "25% off on purchases at www.fashionbug.lk with a minimum bill value of Rs. 10,000",
-      "merchant": "Fashion Bug",
-      "validFrom": "2026-12-10",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/www-fashionbug-lk-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/www-fashionbug-lk-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 25,
-      "minSpend": 10000,
-      "validDays": [
-        "fri",
-        "sat",
-        "sun"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-fdd32edcb161",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "25% off at www.springandsummer.lk",
-      "category": "online",
-      "description": "25% off on www.springandsummer.lk with promo code SSPB20",
-      "merchant": "www.springandsummer.lk",
-      "validFrom": "2026-12-05",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/www-springandsummer-lk-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/www-springandsummer-lk-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 25,
-      "maxDiscountAmount": 50000,
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
       "id": "peoples-bank-5b80ab39325a",
@@ -59681,43 +57914,6 @@
         "classic"
       ],
       "firstSeenAt": "2026-11-09T09:15:11.780Z"
-    },
-    {
-      "id": "peoples-bank-34a48bfa170c",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "www.marcopolohq.com - 25% Off",
-      "category": "online",
-      "description": "25% discount on purchases at Marco Polo HQ online, excluding selected items. Maximum bill value Rs. 50,000/-. Valid on 10th, 11th & 23rd December 2026.",
-      "merchant": "Marco Polo HQ",
-      "validFrom": "2026-12-10",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/www-marcopolohq-com-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/www-marcopolohq-com-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 25,
-      "maxDiscountAmount": 12500,
-      "validDays": [
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "cardTypes": [
-        "credit"
-      ],
-      "cardTiers": [
-        "classic",
-        "gold",
-        "platinum",
-        "signature",
-        "infinite",
-        "world",
-        "premium",
-        "corporate"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
       "id": "peoples-bank-07d2d9e87aa2",
@@ -59819,26 +58015,6 @@
       "status": "active",
       "offerType": "discount",
       "discountPct": 20,
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-46d40239a6a9",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "20% Off on Lassana Cakes, Flowers, and Fruit Baskets",
-      "category": "dining",
-      "description": "20% off on Lassana Cakes (excluding hotel cakes), Flowers, and Fruit Baskets with a minimum bill value of Rs. 7,500 and maximum bill value of Rs. 50,000.",
-      "merchant": "Lassana",
-      "validFrom": "2026-12-19",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/www-lassana-com-15-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/www-lassana-com-15-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 20,
-      "minSpend": 7500,
-      "maxDiscountAmount": 10000,
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
@@ -60266,24 +58442,6 @@
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
-      "id": "peoples-bank-dcbbf0b9824a",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Aminra Jewellers - Up to 45% off",
-      "category": "fashion",
-      "description": "Up to 45% off on selected items at Aminra Jewellers",
-      "merchant": "Aminra Jewellers",
-      "validFrom": "2026-12-18",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/aminra-jewellers-up-to-35-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/aminra-jewellers-up-to-35-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 45,
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
       "id": "peoples-bank-3156ec7ed925",
       "bankId": "peoples-bank",
       "cardId": "peoples-bank-credit-cards",
@@ -60323,28 +58481,6 @@
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
-      "id": "peoples-bank-e717c885b2e4",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Tony Pelle - 30% off",
-      "category": "fashion",
-      "description": "30% discount on purchases at Tony Pelle",
-      "merchant": "Tony Pelle",
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-23",
-      "termsLink": "https://www.peoplesbank.lk/promotion/tony-pelle-30-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/tony-pelle-30-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 30,
-      "maxDiscountAmount": 50000,
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
       "id": "peoples-bank-79269a68bcbd",
       "bankId": "peoples-bank",
       "cardId": "peoples-bank-credit-cards",
@@ -60364,28 +58500,6 @@
       "firstSeenAt": "2026-12-23T02:51:13.440Z"
     },
     {
-      "id": "peoples-bank-b4feb223f440",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "Bata - 30% off",
-      "category": "fashion",
-      "description": "Get 30% off at Bata with your credit card. Maximum bill value Rs. 50,000.",
-      "merchant": "Bata",
-      "validFrom": "2026-12-18",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/bata-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/bata-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "offerType": "discount",
-      "discountPct": 30,
-      "maxDiscountAmount": 15000,
-      "cardTypes": [
-        "credit"
-      ],
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
       "id": "peoples-bank-d29668f48339",
       "bankId": "peoples-bank",
       "cardId": "peoples-bank-credit-cards",
@@ -60401,50 +58515,6 @@
       "status": "active",
       "discountPct": 30,
       "maxDiscountAmount": 15000,
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-735a6ae45411",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "DSI Premier - 25% off",
-      "category": "fashion",
-      "description": "25% off at DSI Premier with a maximum bill value of Rs. 50,000.",
-      "merchant": "DSI Premier",
-      "validFrom": "2026-11-29",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/dsi-premier-25-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/dsi-premier-25-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 25,
-      "maxDiscountAmount": 12500,
-      "cardTypes": [
-        "credit"
-      ],
-      "offerType": "discount",
-      "firstSeenAt": "2026-12-23T02:51:13.440Z"
-    },
-    {
-      "id": "peoples-bank-19647f3b6c07",
-      "bankId": "peoples-bank",
-      "cardId": "peoples-bank-credit-cards",
-      "title": "DSI - 15% off",
-      "category": "fashion",
-      "description": "15% discount at DSI showrooms, factory outlets, and franchise outlets (Nawinna outlet store). Excludes Supersport and WAVES brands. Maximum bill value Rs. 50,000.",
-      "merchant": "DSI",
-      "validFrom": "2026-11-29",
-      "validUntil": "2026-12-24",
-      "termsLink": "https://www.peoplesbank.lk/promotion/dsi-15-off-credit/",
-      "sourceUrl": "https://www.peoplesbank.lk/promotion/dsi-15-off-credit/",
-      "lastReviewedAt": "2026-12-23T02:51:13.440Z",
-      "status": "active",
-      "discountPct": 15,
-      "maxDiscountAmount": 7500,
       "cardTypes": [
         "credit"
       ],
